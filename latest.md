@@ -1,4 +1,4 @@
-# Youni AI Radar · 2026-12-16
+# Youni AI Radar · 2026-12-17
 
 今天有 **60 个不同的项目**。想追热点看飙升，想找练手项目看精选。
 
@@ -7,7 +7,7 @@
 > Star 是 GitHub 用户给项目点的收藏。涨星反映关注度，使用前仍需判断项目是否适合自己。
 > 每天采集一次。表中是两次采集之间的实际净增，飙升榜按间隔折算速度。— 表示缺少可比记录。
 
-北京时间 04:39 采集。当天解释已完成 60 / 60。
+北京时间 09:43 采集。当天解释已完成 60 / 60。
 
 ## 每日飙升榜
 
@@ -15,186 +15,186 @@
 
 | 排名 | 项目 | 能做什么 | 总 Star | 较上次 | 近 3 天 | 近 7 天 |
 | ---: | --- | --- | ---: | ---: | ---: | ---: |
-| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 把 HTML 页面、图片和视频素材变成可修改并导出 MP4 的视频工程。 | 106,474 | +3,160 | +7,006 | +8,902 |
-| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 把电脑上的多个 AI 编程助手放进同一界面，并可从手机接着查看和操作。 | 101,724 | +1,479 | +3,499 | +8,121 |
-| 3 | [morluto/rea](https://github.com/morluto/rea) | 让编码助手检查应用、网站或程序文件，解释某个功能如何实现并列出证据。 | 500,439 | +1,241 | +2,930 | +6,700 |
-| 4 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 把长工具输出保存在本机索引里，只向编码助手返回需要的片段。 | 41,076 | +1,023 | +3,136 | — |
-| 5 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 给编码助手添加一组优先写简单代码、减少过度设计的工作指令。 | 213,838 | +857 | +3,180 | — |
-| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 能记住过往对话、积累任务技能，并通过聊天渠道执行计划任务的 AI 助手。 | 272,923 | +827 | +1,777 | +3,545 |
-| 7 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 把想法、计划或代码库转成可探索的交互图和一页说明。 | 110,861 | +742 | +1,864 | +4,522 |
-| 8 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 为编码助手整理技能、记忆、安全和开发流程配置的工具集合。 | 323,386 | +616 | +1,518 | +3,814 |
-| 9 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 为 AI 助手提供保存、找回和反思任务信息的记忆系统。 | 73,659 | +568 | +1,645 | +6,809 |
-| 10 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 检查电脑的处理器、内存和显卡，推荐可能运行得动的本地模型。 | 41,131 | +513 | — | — |
-| 11 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 把代码及相关文档整理成可查询的关系图，帮助寻找文件和功能之间的联系。 | 161,334 | +479 | +1,036 | +2,660 |
-| 12 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 在本机统一管理模型和账号，并向其他 AI 工具提供兼容接口。 | 98,688 | +425 | +1,018 | +2,590 |
-| 13 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 把网页读取成干净文本或结构化数据，供 AI 助手进一步使用。 | 220,704 | +418 | +919 | +2,299 |
-| 14 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | 用角色参考图、像素人偶和提取工具制作游戏角色动作图集。 | 811 | +575 | — | — |
-| 15 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 让 AI 助手跨社区、视频平台和网页搜集近期主题资料并整理简报。 | 84,739 | +371 | +860 | +2,320 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 你对着麦克风说出任务，它看着 Mac 屏幕，替你点击界面。 | 18,749 | +13,284 | — | — |
+| 2 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 把 DeepSeek Harness 搬到手机上，既能在手机上运行，也能遥控电脑。 | 59,457 | +2,846 | — | — |
+| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 这是让 AI 参与红队演练的项目，红队负责模拟攻击来检验防护。 | 18,000 | +2,324 | — | +8,017 |
+| 4 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | 说话或打字告诉它要做什么，它能跨窗口打开应用、指向按钮、滚动和输入。 | 2,987 | +2,237 | — | — |
+| 5 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 把网页代码和自己的视频素材做成能逐帧修改、导出 MP4 的工程。 | 108,635 | +2,161 | +6,555 | +10,634 |
+| 6 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 让 AI 用文字形式的建模指令创建、组合三维形体并生成预览图。 | 30,009 | +1,896 | — | — |
+| 7 | [PopostAI/popost](https://github.com/PopostAI/popost) | 把视频或多图帖链接转成能继续编辑的项目，也提供现成模板。 | 2,777 | +1,695 | — | — |
+| 8 | [mattpocock/skills](https://github.com/mattpocock/skills) | 这套小型任务说明能教编程助手按项目习惯分类工单、存放文档。 | 349,653 | +1,527 | — | — |
+| 9 | [morluto/rea](https://github.com/morluto/rea) | 让编程助手研究应用或网站的功能，给出实现解释和对应证据。 | 501,840 | +1,401 | +3,376 | +7,048 |
+| 10 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 这是一套可自行部署的安全测试平台，能把每条发现和对应的请求、响应记录关联起来。 | 44,093 | +1,392 | — | — |
+| 11 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 把电脑上的多种 AI 编程助手接到同一界面，手机和网页也能查看同一任务。 | 103,000 | +1,276 | +3,627 | +8,257 |
+| 12 | [openai/plugins](https://github.com/openai/plugins) | OpenAI 把 Codex 插件示例放在一起，展示如何声明插件、附上技能和连接外部工具。 | 10,137 | +1,038 | — | — |
+| 13 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 给编程助手加一套偏向少写代码、避免提前做多余功能的规则。 | 214,752 | +914 | +2,707 | +6,834 |
+| 14 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 让 AI 助手通过一个命令行入口搜索和阅读多个平台的公开内容。 | 121,417 | +802 | +1,333 | +2,328 |
+| 15 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 把工具返回的长文本留在本机，编程助手需要时再搜索相关片段。 | 41,776 | +700 | +2,642 | +6,363 |
 
-### 1. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+### 1. [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
 
-- **项目是什么**　把 HTML 页面、图片和视频素材变成可修改并导出 MP4 的视频工程。
-- **主要目的**　修改标题、字幕或剪辑节奏时，可以继续改同一工程，不用每次从头生成整段视频。
-- **适合谁使用**　适合会使用编码助手的视频制作者；深入定制需要理解网页代码和本地渲染工具。
-- **今日关注理由**　可观察它如何把网页代码变成逐帧可改的视频；作者演示不代表任意素材都能自动剪好。
+- **项目是什么**　你对着麦克风说出任务，它看着 Mac 屏幕，替你点击界面。
+- **主要目的**　不知道某个按钮叫什么时，可以直接描述眼前想做的事。
+- **适合谁使用**　适合想用语音操作电脑的人，Mac 版要求苹果芯片和 macOS 14 或更高版本。
+- **今日关注理由**　它把规划步骤和快速判断分给不同模型。试用前先确认屏幕和语音会发给谁。
 
-约 28.6 小时净增 3,160 星，折合每天约 2,647.6 星
+约 29.1 小时净增 13,284 星，折合每天约 10,969.1 星
 
-语言 TypeScript · Fork 10,070 · 许可证 Apache-2.0 · 标签 agent-skills、ai、ai-agents、ai-video、ai-video-editor
+语言 Python · Fork 3,360 · 许可证 MIT · 标签 ai-agent、claude、computer-use、desktop-agent、gemini
 
-### 2. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+### 2. [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
 
-- **项目是什么**　把电脑上的多个 AI 编程助手放进同一界面，并可从手机接着查看和操作。
-- **主要目的**　离开电脑后仍能查看任务、审阅改动或批准下一步，减少在不同助手界面间切换。
-- **适合谁使用**　适合已安装并登录 Claude Code、Codex 等工具的开发者；需要配置电脑服务和远程连接。
-- **今日关注理由**　可以对照桌面和手机是否显示同一任务，并观察它怎样把代码差异审阅接到提交流程。
+- **项目是什么**　把 DeepSeek Harness 搬到手机上，既能在手机上运行，也能遥控电脑。
+- **主要目的**　离开工位时也能查看任务进度，及时发现哪些操作在等你确认。
+- **适合谁使用**　适合已经用这套编程助手的人，提供安卓、iOS 和鸿蒙客户端。
+- **今日关注理由**　留意动画角色举手的时机，看看能否分清任务正在执行还是在等你确认。
 
-约 28.6 小时净增 1,479 星，折合每天约 1,239.2 星
+约 29.1 小时净增 2,846 星，折合每天约 2,350.0 星
 
-语言 TypeScript · Fork 17,107 · 许可证 MIT · 标签 agent-orchestration、agents、ai、chatgpt、claude
+语言 Dart · Fork 2,319 · 许可证 AGPL-3.0 · 标签 ai-agent、android、android-app、coding-agent、deepseek
 
-### 3. [morluto/rea](https://github.com/morluto/rea)
+### 3. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
-- **项目是什么**　让编码助手检查应用、网站或程序文件，解释某个功能如何实现并列出证据。
-- **主要目的**　遇到没有源码的程序时，帮助追查行为与实现线索，而不是只凭界面猜测。
-- **适合谁使用**　适合做软件分析的开发者和研究者；需要本机分析工具及理解程序结构的基础。
-- **今日关注理由**　值得看结论是否能对应具体证据和局限。功能分析结果仍需人工核对。
+- **项目是什么**　这是让 AI 参与红队演练的项目，红队负责模拟攻击来检验防护。
+- **主要目的**　它尝试把部分需要人持续跟进的演练工作交给软件。
+- **适合谁使用**　面向有明确授权和隔离演练环境的专业安全团队。
+- **今日关注理由**　作者正用 Rust 重写项目，桌面应用也在开发中，评估时要分清计划和已发布功能。
 
-约 28.6 小时净增 1,241 星，折合每天约 1,039.8 星
+约 29.1 小时净增 2,324 星，折合每天约 1,919.0 星
 
-语言 TypeScript · Fork 120,031 · 许可证 MIT · 标签 agent-skills、ai、android、claude-code、cli
+语言 Python · Fork 3,097 · 许可证 Apache-2.0 · 标签 agent、ai、ai-penetration-testing、autonomous-exploit-testing、cybersecurity
 
-### 4. [mksglu/context-mode](https://github.com/mksglu/context-mode)
+### 4. [saadkamal/opensky](https://github.com/saadkamal/opensky)
 
-- **项目是什么**　把长工具输出保存在本机索引里，只向编码助手返回需要的片段。
-- **主要目的**　大量日志或文件内容挤满对话时，可以先检索所需部分，减少无关材料占用窗口。
-- **适合谁使用**　适合经常让编码助手读日志和运行命令的人；需要安装对应插件和本地运行环境。
-- **今日关注理由**　可比较完整输出与返回片段是否保留关键信息。本地插件和另行提供的托管 Gateway 要分别看待。
+- **项目是什么**　说话或打字告诉它要做什么，它能跨窗口打开应用、指向按钮、滚动和输入。
+- **主要目的**　遇到陌生界面，可以先让它指出该点哪里，自己核对后再操作。
+- **适合谁使用**　适合使用 Mac、Windows 或 Linux 的用户，离线使用需配置本地语音和语言模型。
+- **今日关注理由**　作者演示了核对商品评论对应的颜色，可用类似例子检验它能否区分相近选项。
 
-约 28.6 小时净增 1,023 星，折合每天约 857.1 星
+约 29.1 小时净增 2,237 星，折合每天约 1,847.2 星
 
-语言 JavaScript · Fork 2,719 · 许可证 NOASSERTION · 标签 antigravity、claude、claude-code、claude-code-hooks、claude-code-plugins
+语言 JavaScript · Fork 430 · 许可证 MIT · 标签 ai-agent、chatgpt、codex、computer-use、desktop-agent
 
-### 5. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+### 5. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
-- **项目是什么**　给编码助手添加一组优先写简单代码、减少过度设计的工作指令。
-- **主要目的**　避免一个小需求被写成大量封装和依赖，让改动更容易理解和维护。
-- **适合谁使用**　适合已经能审阅代码、希望约束 AI 改动范围的开发者；不能替代代码审查。
-- **今日关注理由**　可以用同一个小需求比较有无这些指令的代码复杂度；README 的节省比例属于作者基准。
+- **项目是什么**　把网页代码和自己的视频素材做成能逐帧修改、导出 MP4 的工程。
+- **主要目的**　只想放大标题或调整一次剪切时，可以保留其余画面。
+- **适合谁使用**　适合会用剪辑工具或 AI 编程助手的人，直接修改底层动画需要懂网页代码。
+- **今日关注理由**　试着只改一行字幕，再检查导出前后其他镜头的时间点有没有变化。
 
-约 28.6 小时净增 857 星，折合每天约 718.0 星
+约 29.1 小时净增 2,161 星，折合每天约 1,784.4 星
 
-语言 JavaScript · Fork 12,687 · 许可证 MIT · 标签 agent-skills、ai-agents、claude、claude-code、claude-code-plugin
+语言 TypeScript · Fork 10,135 · 许可证 Apache-2.0 · 标签 agent-skills、ai、ai-agents、ai-video、ai-video-editor
 
-### 6. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+### 6. [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
 
-- **项目是什么**　能记住过往对话、积累任务技能，并通过聊天渠道执行计划任务的 AI 助手。
-- **主要目的**　长期任务反复交代背景时，可让助手保存和检索相关信息，再接着工作。
-- **适合谁使用**　适合愿意配置模型、工具和执行环境的技术用户；持续运行需要自行管理权限与环境。
-- **今日关注理由**　可以观察一项技能怎样在后续任务中复用，以及保存的记忆是否准确。
+- **项目是什么**　让 AI 用文字形式的建模指令创建、组合三维形体并生成预览图。
+- **主要目的**　批量改模型时，不必为每个版本打开桌面建模软件逐个点选。
+- **适合谁使用**　适合懂基本立体几何、能使用命令行的建模工具开发者。
+- **今日关注理由**　可以按面或边的特征选中局部，值得观察尺寸变化后还能否选对同一处。
 
-约 28.6 小时净增 827 星，折合每天约 692.9 星
+约 29.1 小时净增 1,896 星，折合每天约 1,565.6 星
 
-语言 Python · Fork 62,542 · 许可证 NOASSERTION · 标签 ai、ai-agent、ai-agents、anthropic、chatgpt
+语言 Rust · Fork 2,292 · 许可证 GPL-3.0 · 标签 3d、3mf、ai-agents、cad、gltf
 
-### 7. [tt-a1i/archify](https://github.com/tt-a1i/archify)
+### 7. [PopostAI/popost](https://github.com/PopostAI/popost)
 
-- **项目是什么**　把想法、计划或代码库转成可探索的交互图和一页说明。
-- **主要目的**　复杂方案只靠文字难讲清时，用图展示组成关系和过程，方便共同检查。
-- **适合谁使用**　适合需要解释方案或代码结构的人；通过编码助手使用，仍要核对图中关系。
-- **今日关注理由**　先拿熟悉的小流程试画一张图，检查图形是否帮助理解，而不是只增加装饰。
+- **项目是什么**　把视频或多图帖链接转成能继续编辑的项目，也提供现成模板。
+- **主要目的**　想替换自己旧作品里的素材时，可以沿用原有版式。
+- **适合谁使用**　适合有素材使用权、会配置 AI 助手的设计或剪辑人员。
+- **今日关注理由**　拿自己的多图作品试换一张图，检查文字和其余页面能否独立调整。
 
-约 28.6 小时净增 742 星，折合每天约 621.7 星
+约 29.1 小时净增 1,695 星，折合每天约 1,399.6 星
 
-语言 JavaScript · Fork 7,610 · 许可证 Apache-2.0 · 标签 agent-skills、ai-agents、architecture-diagram、claude-code、claude-skills
+语言 HTML · Fork 274 · 许可证 NOASSERTION · 标签 agent-skills、ai-agents、ai-video、carousel-generator、claude-code
 
-### 8. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+### 8. [mattpocock/skills](https://github.com/mattpocock/skills)
 
-- **项目是什么**　为编码助手整理技能、记忆、安全和开发流程配置的工具集合。
-- **主要目的**　把反复说明的工程规则整理成可复用配置，减少每次开启任务时重新交代。
-- **适合谁使用**　适合已使用 Claude Code、Codex 等工具的开发者；需要理解配置内容再接入项目。
-- **今日关注理由**　简介覆盖多种工作规范，但当前 README 摘录主要是页首，具体模块边界需继续核对。
+- **项目是什么**　这套小型任务说明能教编程助手按项目习惯分类工单、存放文档。
+- **主要目的**　团队换项目后，不用每次对话都重讲标签和目录约定。
+- **适合谁使用**　适合用 Codex 等工具协作开发、已有工单管理习惯的团队。
+- **今日关注理由**　先读一条工单分类规则，看看哪些约定能单独替换成自己团队的做法。
 
-约 28.6 小时净增 616 星，折合每天约 516.1 星
+约 29.1 小时净增 1,527 星，折合每天约 1,260.9 星
 
-语言 JavaScript · Fork 47,303 · 许可证 MIT · 标签 ai-agents、anthropic、claude、claude-code、developer-tools
+语言 Shell · Fork 29,651 · 许可证 MIT · 标签 未标注
 
-### 9. [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
+### 9. [morluto/rea](https://github.com/morluto/rea)
 
-- **项目是什么**　为 AI 助手提供保存、找回和反思任务信息的记忆系统。
-- **主要目的**　让长时间工作的助手利用过去的信息继续任务，减少只会翻聊天记录的局限。
-- **适合谁使用**　适合给现有助手接入长期记忆的应用开发者；需要配置服务或客户端。
-- **今日关注理由**　可设计两次相隔的任务，检查第二次是否找回正确信息。作者的基准领先说法未在此复测。
+- **项目是什么**　让编程助手研究应用或网站的功能，给出实现解释和对应证据。
+- **主要目的**　接手资料不全的旧应用时，能从一个可见行为入手梳理实现思路。
+- **适合谁使用**　适合维护自有或获准分析的软件、能核对技术细节的工程师。
+- **今日关注理由**　重点看解释能否指向具体证据，分清观察到的行为和模型推测。
 
-约 28.6 小时净增 568 星，折合每天约 475.9 星
+约 29.1 小时净增 1,401 星，折合每天约 1,156.9 星
 
-语言 Python · Fork 9,133 · 许可证 MIT · 标签 agentic-ai、agents、ai-memory、memory
+语言 TypeScript · Fork 120,243 · 许可证 MIT · 标签 agent-skills、ai、android、claude-code、cli
 
-### 10. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
+### 10. [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
 
-- **项目是什么**　检查电脑的处理器、内存和显卡，推荐可能运行得动的本地模型。
-- **主要目的**　下载大模型前先估算能否装下，减少下载后才发现内存不够的折腾。
-- **适合谁使用**　适合想在本机运行模型的人；实际速度还取决于硬件、模型格式和运行设置。
-- **今日关注理由**　它区分估算与实测数据，还能规划多张显卡的模型摆放，适合比较预测和真实结果。
+- **项目是什么**　这是一套可自行部署的安全测试平台，能把每条发现和对应的请求、响应记录关联起来。
+- **主要目的**　团队复核报告时，能找到支撑结论的原始记录。
+- **适合谁使用**　面向有授权范围、审批流程和部署能力的安全团队。
+- **今日关注理由**　它把测试进度和已有证据分开记录，便于审查哪些结论还缺依据。
 
-约 28.6 小时净增 513 星，折合每天约 429.8 星
+约 29.1 小时净增 1,392 星，折合每天约 1,149.4 星
 
-语言 Rust · Fork 2,955 · 许可证 MIT · 标签 gguf、llm、localai、mlx、skill
+语言 Go · Fork 15,823 · 许可证 AGPL-3.0 · 标签 ai、ai-agents、artex、autonomous-agents、bug-bounty
 
-### 11. [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
+### 11. [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
 
-- **项目是什么**　把代码及相关文档整理成可查询的关系图，帮助寻找文件和功能之间的联系。
-- **主要目的**　接手陌生项目时，减少在代码、数据库说明和配置之间来回找关系。
-- **适合谁使用**　适合阅读和维护代码库的开发者；需要理解代码结构，不能把自动关系图当成完整事实。
-- **今日关注理由**　简介强调本地语法解析和关系说明，但 README 摘录较少，可先核对一条关系对应什么源码。
+- **项目是什么**　把电脑上的多种 AI 编程助手接到同一界面，手机和网页也能查看同一任务。
+- **主要目的**　在电脑上开始工作后，离开工位也能确认下一步。
+- **适合谁使用**　适合已经在电脑上配置并登录 Codex 或 Claude Code 等工具的人。
+- **今日关注理由**　同一对话可以换助手，值得检查交接后任务要求和已做的改动是否清楚。
 
-约 28.6 小时净增 479 星，折合每天约 401.3 星
+约 29.1 小时净增 1,276 星，折合每天约 1,053.6 星
 
-语言 Python · Fork 15,572 · 许可证 Apache-2.0 · 标签 ai-agents、antigravity、ast、claude-code、code-analysis
+语言 TypeScript · Fork 17,292 · 许可证 MIT · 标签 agent-orchestration、agents、ai、chatgpt、claude
 
-### 12. [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
+### 12. [openai/plugins](https://github.com/openai/plugins)
 
-- **项目是什么**　在本机统一管理模型和账号，并向其他 AI 工具提供兼容接口。
-- **主要目的**　多个工具分别填写模型配置很麻烦，可以让它们共用一个本地入口。
-- **适合谁使用**　适合会配置模型渠道和本地服务的用户；不同渠道可能需要账号或密钥。
-- **今日关注理由**　README 明确可用性、限额和登录要求取决于渠道与网络，不能把简介中的免费不限量当成保证。
+- **项目是什么**　OpenAI 把 Codex 插件示例放在一起，展示如何声明插件、附上技能和连接外部工具。
+- **主要目的**　第一次做插件时，可以对照实例分清哪些文件必备、哪些按需添加。
+- **适合谁使用**　适合想扩展 Codex、能阅读 JSON 配置文件的人。
+- **今日关注理由**　对照 Figma 和 Notion 两个例子，看看相同的插件结构如何承载不同任务。
 
-约 28.6 小时净增 425 星，折合每天约 356.1 星
+约 29.1 小时净增 1,038 星，折合每天约 857.1 星
 
-语言 JavaScript · Fork 2,854 · 许可证 NOASSERTION · 标签 ai-agents、deepseek、deepseek-harness、developer-tools、dsh
+语言 JavaScript · Fork 1,256 · 许可证 未标注 · 标签 未标注
 
-### 13. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+### 13. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
-- **项目是什么**　把网页读取成干净文本或结构化数据，供 AI 助手进一步使用。
-- **主要目的**　网页里导航、广告和动态内容混杂时，帮助整理成更容易检索和分析的材料。
-- **适合谁使用**　适合搭建资料采集或知识问答应用的开发者；本地、自托管和云端能力需要区分。
-- **今日关注理由**　可用同一网页检查正文是否完整。搜索和 Alexandria 数据源属于云端介绍的功能。
+- **项目是什么**　给编程助手加一套偏向少写代码、避免提前做多余功能的规则。
+- **主要目的**　修一个小问题时，减少顺手扩建一大套暂时用不到的功能。
+- **适合谁使用**　适合能审查代码改动、会运行测试的开发者。
+- **今日关注理由**　用同一需求对比启用前后的改动量和测试覆盖，作者的测评数字只对应其测试条件。
 
-约 28.6 小时净增 418 星，折合每天约 350.2 星
+约 29.1 小时净增 914 星，折合每天约 754.7 星
 
-语言 TypeScript · Fork 11,630 · 许可证 AGPL-3.0 · 标签 ai、ai-agents、ai-crawler、ai-scraping、ai-search
+语言 JavaScript · Fork 12,576 · 许可证 MIT · 标签 agent-skills、ai-agents、claude、claude-code、claude-code-plugin
 
-### 14. [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)
+### 14. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
 
-- **项目是什么**　用角色参考图、像素人偶和提取工具制作游戏角色动作图集。
-- **主要目的**　生成角色后还要裁切、对齐和补方向时，提供一套从参考到游戏素材的流程。
-- **适合谁使用**　适合独立游戏美术和开发者；需要图像生成工具及图集处理、游戏引擎基础。
-- **今日关注理由**　可先检查一个走路循环的像素对齐和左右方向，README 的质量指标属于作者自测。
+- **项目是什么**　让 AI 助手通过一个命令行入口搜索和阅读多个平台的公开内容。
+- **主要目的**　整理一个项目的讨论和视频资料时，减少在不同网站之间复制粘贴。
+- **适合谁使用**　适合会配置命令行工具的调研人员，可读范围取决于平台访问条件。
+- **今日关注理由**　选一条公开讨论和一段视频，对照原文确认助手实际读到了哪些内容。
 
-约 42.8 小时净增 575 星，折合每天约 322.2 星
+约 29.1 小时净增 802 星，折合每天约 662.2 星
 
-语言 Python · Fork 93 · 许可证 NOASSERTION · 标签 agent-skill、cc0、gamedev、godot、indie-game
+语言 Python · Fork 11,007 · 许可证 MIT · 标签 agent-infrastructure、ai-agent、ai-search、automation、bilibili
 
-### 15. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+### 15. [mksglu/context-mode](https://github.com/mksglu/context-mode)
 
-- **项目是什么**　让 AI 助手跨社区、视频平台和网页搜集近期主题资料并整理简报。
-- **主要目的**　研究一个话题时，不用手动逐个平台拼接讨论、视频和网页线索。
-- **适合谁使用**　适合资料研究人员和熟悉 Agent 技能配置的用户；部分来源需要密钥或登录。
-- **今日关注理由**　可抽查简报中的原始来源与日期，区分热度排序、平台覆盖和内容真实性。
+- **项目是什么**　把工具返回的长文本留在本机，编程助手需要时再搜索相关片段。
+- **主要目的**　一大段测试日志容易挤掉对话里早先的需求，按需查找可以少放些无关内容。
+- **适合谁使用**　适合经常处理长日志、能给编程助手装插件的人。
+- **今日关注理由**　可用一段含两处报错的日志检验是否漏掉线索，并留意本地插件和托管服务的区别。
 
-约 28.6 小时净增 371 星，折合每天约 310.8 星
+约 29.1 小时净增 700 星，折合每天约 578.0 星
 
-语言 Python · Fork 7,687 · 许可证 MIT · 标签 agent-skills、artificial-intelligence、automation、bot、codex
+语言 JavaScript · Fork 2,756 · 许可证 NOASSERTION · 标签 antigravity、claude、claude-code、claude-code-hooks、claude-code-plugins
 
 [返回每日飙升榜](#每日飙升榜)
 
@@ -204,186 +204,186 @@
 
 | 排名 | 项目 | 能做什么 | 总 Star | 较上次 | 近 3 天 | 近 7 天 |
 | ---: | --- | --- | ---: | ---: | ---: | ---: |
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 通过说话和屏幕画面，让 macOS 上的助手规划并执行点击等操作。 | 5,465 | — | — | — |
-| 2 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | 在 macOS、Windows 和 Linux 上用语音或文字控制应用窗口。 | 750 | — | — | — |
-| 3 | [icodehq/icode-dive](https://github.com/icodehq/icode-dive) | 把桌面任务变成带操作预览、确认和回放记录的 AI 执行流程。 | 310 | — | — | — |
-| 4 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | 检查电脑硬件，选择本地模型，并协助安装和调整 Ollama 的运行设置。 | 6,975 | — | — | — |
-| 5 | [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor) | 研究能否从 MacBook 的振动传感器推测按键，并提供演示和防御实验。 | 470 | — | — | — |
-| 6 | [RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable) | 提供把一个本地编码模型接入 llama.cpp、VS Code 和 OpenCode 的安装指南。 | 406 | — | — | — |
-| 7 | [BraDeep-AI/AI-HotStuff](https://github.com/BraDeep-AI/AI-HotStuff) | 项目简介称可生成图片和视频，当前 README 只有项目标题。 | 282 | +187 | — | — |
-| 8 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | 按提供商整理免费 AI 接口、模型名称、限额和调用示例的资源清单。 | 2,937 | — | — | — |
-| 9 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | 汇集量化交易学习路线、回测示例和多助手交易实验的项目。 | 1,113 | — | — | — |
-| 10 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | 把分层角色图放进浏览器工作台，用摄像头动作驱动转头和表情。 | 3,427 | — | — | — |
-| 11 | [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) | 整理视频制作技能，并提供参考视频拆解、抽帧和代码成片的工作流程。 | 922 | — | — | — |
-| 12 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 把学习主题做成浏览器互动游戏，让用户通过选择和反馈练习概念。 | 7,728 | — | — | — |
-| 13 | [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) | 把 Mac 上已登录的 Gemini 应用连接成可由命令行或 AI 工具调用的后台助手。 | 799 | — | +345 | — |
-| 14 | [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) | 用多个 AI 助手组织隔离实验室内的软件安全研究，并保存推理和验证记录。 | 688 | — | — | — |
-| 15 | [xsser/agx](https://github.com/xsser/agx) | 把 Gemini 网页任务接入命令行、编程工具或远程 MCP 工具接口的桥接程序。 | 638 | — | — | — |
+| 1 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 把屏幕画面交给选定的模型，让桌面助手定位和点击界面元素。 | 1,202 | — | — | — |
+| 2 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | 把手机拍摄的实景视频转成 Blender 中可编辑的三维场景，并标出测量值和推测值。 | 265 | — | — | — |
+| 3 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | 让 Siri 的问答、画图等功能分别使用你选择的模型服务。 | 261 | — | — | — |
+| 4 | [future-agi/omega](https://github.com/future-agi/omega) | 用 TypeScript 给一个或多个 AI 助手设定长期目标，连接工具和跨会话记忆。 | 1,469 | +622 | — | — |
+| 5 | [icodehq/icode-dive](https://github.com/icodehq/icode-dive) | 用同一套语音入口指挥桌面操作和 Codex 等编程助手，还能回看步骤和画面。 | 508 | +198 | — | — |
+| 6 | [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) | 从文档、图片或音视频里按约定的分类提取对象和关系，保留每条事实的出处。 | 1,089 | +359 | — | — |
+| 7 | [nexu-io/opendesign-tv](https://github.com/nexu-io/opendesign-tv) | 把短剧或动态漫画脚本拆成镜头，串起关键画面、视频生成、口型匹配和合成。 | 448 | — | — | — |
+| 8 | [current/matter](https://github.com/current/matter) | 把 Mac 上多个编程助手的任务集中到一个窗口，也可从浏览器和手机查看。 | 317 | — | — | — |
+| 9 | [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) | 用本机模型听懂语音、选择桌面动作、点击并语音回答，也能只启用点击模块。 | 316 | — | — | — |
+| 10 | [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 把发布在 X 上的 AI 作品整理成卡片，链接原帖、视频和部分制作资料。 | 524 | +161 | — | — |
+| 11 | [ZSeven-W/craft-flow](https://github.com/ZSeven-W/craft-flow) | 在 Antigravity 里用对话安排镜头，再在侧栏手动修改时间线、图层和文字。 | 260 | — | — | — |
+| 12 | [Linus-Ma/CryptoPerpML](https://github.com/Linus-Ma/CryptoPerpML) | 用历史行情离线回放加密货币永续合约策略，记录成交和资金变化。 | 250 | — | — | — |
+| 13 | [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor) | 一项研究 MacBook 运动传感器数据是否可能泄露键盘输入的隐私实验。 | 623 | +153 | — | — |
+| 14 | [soflomart/proof-of-humanity](https://github.com/soflomart/proof-of-humanity) | 一个将真人验证、内容创作过程证明和旧网页存档结合起来的网络实验。 | 239 | — | — | — |
+| 15 | [StanislavV01/pdfctx](https://github.com/StanislavV01/pdfctx) | 把 PDF、文档和幻灯片拆成可检索的段落与表格，让 AI 引用具体页码和位置。 | 673 | +227 | — | — |
 
-### 1. [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+### 1. [lymvista/DeskDive](https://github.com/lymvista/DeskDive)
 
-- **项目是什么**　通过说话和屏幕画面，让 macOS 上的助手规划并执行点击等操作。
-- **主要目的**　双手忙碌或不熟悉界面时，可把目标说出来，让助手识别屏幕上的操作位置。
-- **适合谁使用**　适合愿意测试桌面助手的 Mac 用户；需要 macOS 14 以上、权限配置及模型接入。
-- **今日关注理由**　它提供先展示计划但不点击的试运行；新项目可先观察目标识别，免费演示与真实模型执行不同。
+- **项目是什么**　把屏幕画面交给选定的模型，让桌面助手定位和点击界面元素。
+- **主要目的**　需要清空画布等操作时，可以先停下来让人确认。
+- **适合谁使用**　适合想试桌面自动化、能配置模型连接的用户。
+- **今日关注理由**　演示里有确认、停止和取消三个动作，值得先分清它们各自在什么时候生效。
 
-创建约 0 天，累计 5465 星，按创建以来的平均速度估算
+创建约 1 天，累计 1202 星，按创建以来的平均速度估算
 
-语言 Python · Fork 958 · 许可证 MIT · 标签 ai-agent、claude、computer-use、gemini、llm
+语言 Rust · Fork 131 · 许可证 Apache-2.0 · 标签 codex、computer-use、computer-use-agent、deepseek、desktop-agent
 
-### 2. [saadkamal/opensky](https://github.com/saadkamal/opensky)
+### 2. [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything)
 
-- **项目是什么**　在 macOS、Windows 和 Linux 上用语音或文字控制应用窗口。
-- **主要目的**　遇到陌生工具栏或跨窗口任务时，尝试让助手找按钮、输入文字和执行步骤。
-- **适合谁使用**　适合愿意试用实验性桌面自动化的用户；需下载对应版本并选择模型。
-- **今日关注理由**　项目仍是公开接口上的实验，可先用简单、可还原的任务检查理解和操作是否一致。
+- **项目是什么**　把手机拍摄的实景视频转成 Blender 中可编辑的三维场景，并标出测量值和推测值。
+- **主要目的**　想在虚拟房间里重新布光时，不用从空白场景逐面搭墙。
+- **适合谁使用**　适合使用 Blender 和编程助手的人，最好能提供一处已知尺寸作参照。
+- **今日关注理由**　用一块地砖定比例，再拿实际量过的门宽核对重建误差。
 
-创建约 0 天，累计 750 星，按创建以来的平均速度估算
+创建约 0 天，累计 265 星，按创建以来的平均速度估算
 
-语言 JavaScript · Fork 128 · 许可证 MIT · 标签 chatgpt、codex、computer-use、desktop-agent、desktop-automation
+语言 Python · Fork 19 · 许可证 MIT · 标签 3d-reconstruction、agent-skills、blender、camera-tracking、claude-code
 
-### 3. [icodehq/icode-dive](https://github.com/icodehq/icode-dive)
+### 3. [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)
 
-- **项目是什么**　把桌面任务变成带操作预览、确认和回放记录的 AI 执行流程。
-- **主要目的**　助手点击前难以知道它要做什么时，用目标旁的确认提示和逐步记录帮助检查。
-- **适合谁使用**　适合有本地构建和模型配置能力的开发者；当前尚无签名公开发行版。
-- **今日关注理由**　值得看试运行、人工确认和历史回放如何区分，回放本身不应重新执行动作。
+- **项目是什么**　让 Siri 的问答、画图等功能分别使用你选择的模型服务。
+- **主要目的**　想只换问答模型、保留其他功能原设置时，可以分项控制。
+- **适合谁使用**　适合熟悉 iOS 网络配置的人，涉及证书信任和密钥管理。
+- **今日关注理由**　先看各功能的实测范围和数据去向，某项问答可用并不代表所有设备都能画图。
 
-创建约 0 天，累计 310 星，按创建以来的平均速度估算
+创建约 0 天，累计 261 星，按创建以来的平均速度估算
 
-语言 Go · Fork 11 · 许可证 Apache-2.0 · 标签 chatgpt、codex、computer-use、desktop-agent、desktop-automation
+语言 JavaScript · Fork 31 · 许可证 MIT · 标签 未标注
 
-### 4. [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
+### 4. [future-agi/omega](https://github.com/future-agi/omega)
 
-- **项目是什么**　检查电脑硬件，选择本地模型，并协助安装和调整 Ollama 的运行设置。
-- **主要目的**　不清楚模型大小、内存和上下文该怎么选时，把多步配置收进命令行流程。
-- **适合谁使用**　适合想用本地模型且能操作终端的人；需要下载模型并满足内存和磁盘条件。
-- **今日关注理由**　作者仅列出特定 Windows 显卡环境的测试，其他设备效果不能直接套用。
+- **项目是什么**　用 TypeScript 给一个或多个 AI 助手设定长期目标，连接工具和跨会话记忆。
+- **主要目的**　耗时几小时的任务中途退出后，需要知道已经做到了哪一步。
+- **适合谁使用**　适合会编程、正在搭建多步骤任务系统的工程师。
+- **今日关注理由**　用一个分段整理文档的任务，检查中断后哪些进度能恢复、哪些步骤会重复。
 
-创建约 5 天，累计 6975 星，按创建以来的平均速度估算
+创建约 6 天，累计 1469 星，按两次采集间的涨星速度计算
 
-语言 Python · Fork 715 · 许可证 MIT · 标签 abliterated、cli、gguf、llm、local-ai
+语言 TypeScript · Fork 52 · 许可证 Apache-2.0 · 标签 agent-framework、ai-agents、autonomous-agents、mcp、multi-agent
 
-### 5. [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor)
+### 5. [icodehq/icode-dive](https://github.com/icodehq/icode-dive)
 
-- **项目是什么**　研究能否从 MacBook 的振动传感器推测按键，并提供演示和防御实验。
-- **主要目的**　帮助理解一个看似无关的传感器怎样暴露输入信息，以及如何评估这种风险。
-- **适合谁使用**　适合在自有设备上做隐私研究的人；需要 Apple Silicon MacBook、Python 和编译工具。
-- **今日关注理由**　可关注传感器信号、按键时间和识别率的区别；作者只测试了指定硬件和系统。
+- **项目是什么**　用同一套语音入口指挥桌面操作和 Codex 等编程助手，还能回看步骤和画面。
+- **主要目的**　口头交代一串动作后，可以通过历史记录定位哪一步理解错了。
+- **适合谁使用**　适合愿意配置视觉模型和本机桌面连接组件的用户。
+- **今日关注理由**　作者说明演示用了脚本和模拟桌面，真实环境下的识别效果需要另行验证。
 
-创建约 1 天，累计 470 星，按创建以来的平均速度估算
+创建约 1 天，累计 508 星，按两次采集间的涨星速度计算
 
-语言 Python · Fork 40 · 许可证 MIT · 标签 accelerometer、apple-silicon、gyroscope、keystroke-inference、macbook
+语言 Go · Fork 17 · 许可证 Apache-2.0 · 标签 chatgpt、claude-code、codex、computer-use、desktop-agent
 
-### 6. [RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable)
+### 6. [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything)
 
-- **项目是什么**　提供把一个本地编码模型接入 llama.cpp、VS Code 和 OpenCode 的安装指南。
-- **主要目的**　想在本机试用编码模型时，减少自行查模型文件、启动服务和编辑器接入的步骤。
-- **适合谁使用**　适合懂终端、愿意下载大型模型的开发者；需要核对内存、模型文件和许可。
-- **今日关注理由**　可先看硬件检查与不同文件大小的选择，蒸馏来源和能力描述属于项目资料，未独立验证。
+- **项目是什么**　从文档、图片或音视频里按约定的分类提取对象和关系，保留每条事实的出处。
+- **主要目的**　多份资料用不同说法描述同一个人或机构时，方便统一整理和回查。
+- **适合谁使用**　适合搭建知识库、能定义分类规则并接入命令行工具的团队。
+- **今日关注理由**　把同一件事的两份材料放在一起，检查每条关系能否分别追溯到原文。
 
-创建约 1 天，累计 406 星，按创建以来的平均速度估算
+创建约 10 天，累计 1089 星，按两次采集间的涨星速度计算
 
-语言 Python · Fork 55 · 许可证 NOASSERTION · 标签 open-source-ai
+语言 Rust · Fork 121 · 许可证 Apache-2.0 · 标签 ai-agents、entity-extraction、grpc、information-extraction、json-ld
 
-### 7. [BraDeep-AI/AI-HotStuff](https://github.com/BraDeep-AI/AI-HotStuff)
+### 7. [nexu-io/opendesign-tv](https://github.com/nexu-io/opendesign-tv)
 
-- **项目是什么**　项目简介称可生成图片和视频，当前 README 只有项目标题。
-- **主要目的**　它宣称面向图片与视频创作，但现有资料不足以确认具体操作流程和本地能力。
-- **适合谁使用**　适合先做资料核查的人；目前无法从留存摘录判断安装方式、费用或模型门槛。
-- **今日关注理由**　新项目的累计收藏不等于验证结果；先核对完整文档、源码和演示，再判断是否适合使用。
+- **项目是什么**　把短剧或动态漫画脚本拆成镜头，串起关键画面、视频生成、口型匹配和合成。
+- **主要目的**　调整一个镜头时，可以看清哪些后续制作步骤会受影响。
+- **适合谁使用**　适合有分镜基础、会配置编程助手和生成模型的制作人员。
+- **今日关注理由**　从模板里抽一个镜头看各步输入输出，实际费用要按所用模型核算。
 
-创建约 1 天，累计 282 星，按两次采集间的涨星速度计算
+创建约 2 天，累计 448 星，按创建以来的平均速度估算
 
-语言 未标注 · Fork 0 · 许可证 未标注 · 标签 uncensored-ai-image-video-generator
+语言 TypeScript · Fork 95 · 许可证 Apache-2.0 · 标签 agent-skills、ai-agents、ai-video、claude-code、codex
 
-### 8. [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)
+### 8. [current/matter](https://github.com/current/matter)
 
-- **项目是什么**　按提供商整理免费 AI 接口、模型名称、限额和调用示例的资源清单。
-- **主要目的**　测试模型前不用反复寻找接口地址、注册条件和可用额度。
-- **适合谁使用**　适合练习调用模型接口的开发者；通常仍需账号、密钥并遵守各家的限额。
-- **今日关注理由**　它把长期免费、周期额度和一次性试用分开记录，使用前仍应回到提供商确认当前条件。
+- **项目是什么**　把 Mac 上多个编程助手的任务集中到一个窗口，也可从浏览器和手机查看。
+- **主要目的**　同时开着多个任务时，可以先处理那些正等你回应的对话。
+- **适合谁使用**　适合已有工具账号并在 Mac 上运行编程助手的用户。
+- **今日关注理由**　每个任务可以使用独立的代码工作目录，适合观察并行修改如何互不干扰。
 
-创建约 5 天，累计 2937 星，按创建以来的平均速度估算
+创建约 2 天，累计 317 星，按创建以来的平均速度估算
 
-语言 Python · Fork 357 · 许可证 NOASSERTION · 标签 awesome-list、free-llm-api
+语言 TypeScript · Fork 27 · 许可证 MIT · 标签 未标注
 
-### 9. [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading)
+### 9. [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)
 
-- **项目是什么**　汇集量化交易学习路线、回测示例和多助手交易实验的项目。
-- **主要目的**　把策略学习、历史数据测试和模拟交易组织起来，帮助理解各环节如何衔接。
-- **适合谁使用**　适合有 Python 基础、想研究交易系统的人；实盘涉及资金风险，不能据此推定收益。
-- **今日关注理由**　可先研究回测与模拟订单的边界，作者的决策流程不等于已经证明可盈利。
+- **项目是什么**　用本机模型听懂语音、选择桌面动作、点击并语音回答，也能只启用点击模块。
+- **主要目的**　只想试一个简单的桌面动作时，可以先省去整套语音对话配置。
+- **适合谁使用**　适合愿意下载本地模型并检查电脑算力的用户。
+- **今日关注理由**　从点击定位开始，逐步加上听写和语音反馈，容易分辨错误出现在哪个环节。
 
-创建约 3 天，累计 1113 星，按创建以来的平均速度估算
+创建约 2 天，累计 316 星，按创建以来的平均速度估算
 
-语言 Python · Fork 134 · 许可证 NOASSERTION · 标签 ai-trading、algorithmic-trading、alpaca、backtesting、chatgpt
+语言 Python · Fork 49 · 许可证 Apache-2.0 · 标签 ai-agent、computer-use、decision-model、desktop-automation、gui-agent
 
-### 10. [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)
+### 10. [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra)
 
-- **项目是什么**　把分层角色图放进浏览器工作台，用摄像头动作驱动转头和表情。
-- **主要目的**　想测试虚拟角色时，把动画预览、面部动作输入和角色切换放到同一界面。
-- **适合谁使用**　适合虚拟形象爱好者和前端开发者；需要摄像头并分别核对代码与角色素材许可。
-- **今日关注理由**　可比较真实面捕与预录动作回放；README 明确演示片有定制效果，不能当成默认表现。
+- **项目是什么**　把发布在 X 上的 AI 作品整理成卡片，链接原帖、视频和部分制作资料。
+- **主要目的**　看到一个效果想了解做法时，可以直接筛选附有代码、演示或提示词的条目。
+- **适合谁使用**　适合学习 AI 视觉制作的人，阅读卡片无需编程，复现实例则取决于所用工具。
+- **今日关注理由**　选一张带制作步骤的卡片，区分能实际复做的环节和只展示了结果的环节。
 
-创建约 6 天，累计 3427 星，按创建以来的平均速度估算
+创建约 4 天，累计 524 星，按两次采集间的涨星速度计算
 
-语言 TypeScript · Fork 389 · 许可证 AGPL-3.0 · 标签 2d-animation、agent-skills、ai-agent、anime、arkit
+语言 JavaScript · Fork 45 · 许可证 CC0-1.0 · 标签 agent-skills、ai-video、awesome、awesome-list、blender
 
-### 11. [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)
+### 11. [ZSeven-W/craft-flow](https://github.com/ZSeven-W/craft-flow)
 
-- **项目是什么**　整理视频制作技能，并提供参考视频拆解、抽帧和代码成片的工作流程。
-- **主要目的**　不清楚该用什么工具处理素材时，先按任务查找路线，再整理分镜和处理要求。
-- **适合谁使用**　适合会使用编码助手的视频制作人员；部分步骤需要 Python、ffmpeg 和代码基础。
-- **今日关注理由**　可先检查一次视频拆解是否能对应原片证据；收录数量和测试评级属于作者整理结果。
+- **项目是什么**　在 Antigravity 里用对话安排镜头，再在侧栏手动修改时间线、图层和文字。
+- **主要目的**　AI 粗剪后遇到字幕位置或时长不合适，可以直接微调。
+- **适合谁使用**　适合使用 Antigravity 的创作者，调用 Google Flow 生成素材需要自己的额度。
+- **今日关注理由**　试着让助手排好镜头后只调整一处文字，观察人工修改能否保留在同一工程里。
 
-创建约 3 天，累计 922 星，按创建以来的平均速度估算
+创建约 2 天，累计 260 星，按创建以来的平均速度估算
 
-语言 Python · Fork 120 · 许可证 MIT · 标签 未标注
+语言 JavaScript · Fork 20 · 许可证 NOASSERTION · 标签 ai-native、ai-video、antigravity、creative-studio、flow-music
 
-### 12. [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)
+### 12. [Linus-Ma/CryptoPerpML](https://github.com/Linus-Ma/CryptoPerpML)
 
-- **项目是什么**　把学习主题做成浏览器互动游戏，让用户通过选择和反馈练习概念。
-- **主要目的**　只看解释难以理解规则后果时，用可重玩的游戏观察不同决策的结果。
-- **适合谁使用**　适合想尝试游戏化学习的人，以及准备改造示例的开发者；自建游戏需要配置环境。
-- **今日关注理由**　先选一个熟悉主题，核对游戏规则是否真的对应知识点，而不是只有答题外壳。
+- **项目是什么**　用历史行情离线回放加密货币永续合约策略，记录成交和资金变化。
+- **主要目的**　研究模型结果时，可以把手续费、资金费和订单未完全成交造成的差异拆开看。
+- **适合谁使用**　面向懂 Python、深度学习和回测的研究者，仓库介绍的私有实盘系统与公开回放有区别。
+- **今日关注理由**　重点看模型如何用较早数据训练、再用后来的数据检验，历史表现无法保证未来收益。
 
-创建约 9 天，累计 7728 星，按创建以来的平均速度估算
+创建约 2 天，累计 250 星，按创建以来的平均速度估算
 
-语言 JavaScript · Fork 735 · 许可证 MIT · 标签 agentic-ai、ai-agents、browser-games、edtech、game-based-learning
+语言 Python · Fork 5 · 许可证 未标注 · 标签 algorithmic-trading、backtesting、crypto-trading、cta、data-engineering
 
-### 13. [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock)
+### 13. [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor)
 
-- **项目是什么**　把 Mac 上已登录的 Gemini 应用连接成可由命令行或 AI 工具调用的后台助手。
-- **主要目的**　需要把独立任务交给本机 Gemini 时，减少手动切窗口、发送和收集结果。
-- **适合谁使用**　适合 Apple Silicon、macOS 15 以上且已开通 Gemini 任务模式的用户；需要辅助功能权限。
-- **今日关注理由**　可关注任务结果回收和避免重复发送的设计，后台无弹窗等说法仍需在自己的环境验证。
+- **项目是什么**　一项研究 MacBook 运动传感器数据是否可能泄露键盘输入的隐私实验。
+- **主要目的**　帮助评估看似与文字无关的设备数据可能带来的隐私风险。
+- **适合谁使用**　适合关注设备隐私的用户和能阅读模型评估结果的研究者。
+- **今日关注理由**　重点看作者的防护建议和实验适用范围，单段演示无法代表所有机型和输入习惯。
 
-创建约 3 天，累计 799 星，按创建以来的平均速度估算
+创建约 2 天，累计 623 星，按两次采集间的涨星速度计算
 
-语言 Python · Fork 104 · 许可证 MIT · 标签 ai-coding、antigravity、claude-code、codex、cursor
+语言 Python · Fork 56 · 许可证 MIT · 标签 accelerometer、apple-silicon、gyroscope、keystroke-inference、macbook
 
-### 14. [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)
+### 14. [soflomart/proof-of-humanity](https://github.com/soflomart/proof-of-humanity)
 
-- **项目是什么**　用多个 AI 助手组织隔离实验室内的软件安全研究，并保存推理和验证记录。
-- **主要目的**　复杂安全审计涉及部署、分析和复核时，用统一流程串起证据和分工。
-- **适合谁使用**　适合对自有或明确授权软件进行测试的安全团队；需要隔离实验环境和专业知识。
-- **今日关注理由**　值得看发现是否有可复核证据及独立反证，README 的漏洞数量不代表每次研究都能成功。
+- **项目是什么**　一个将真人验证、内容创作过程证明和旧网页存档结合起来的网络实验。
+- **主要目的**　它尝试分别回答谁在访问网页、内容如何产生、过去的网页是什么样这几个问题。
+- **适合谁使用**　适合研究身份验证和网页存档的产品人员，公开测试版只实现了部分设想。
+- **今日关注理由**　对照演示和路线图，区分已能体验的旧网页检索与仍在规划的内容证明。
 
-创建约 3 天，累计 688 星，按创建以来的平均速度估算
+创建约 2 天，累计 239 星，按创建以来的平均速度估算
 
-语言 Python · Fork 239 · 许可证 Apache-2.0 · 标签 0day、ai-security、appsec、autonomous-agents、codex
+语言 TypeScript · Fork 15 · 许可证 Apache-2.0 · 标签 未标注
 
-### 15. [xsser/agx](https://github.com/xsser/agx)
+### 15. [StanislavV01/pdfctx](https://github.com/StanislavV01/pdfctx)
 
-- **项目是什么**　把 Gemini 网页任务接入命令行、编程工具或远程 MCP 工具接口的桥接程序。
-- **主要目的**　希望从已有开发工具调用网页端任务时，减少手动往返界面和收集结果。
-- **适合谁使用**　适合理解账号会话、模型配置和远程访问的技术用户；需要自行核对服务使用条件。
-- **今日关注理由**　简介中的额度翻倍是作者说法，不是新增官方额度；重点观察接入方式、账号边界和任务续接。
+- **项目是什么**　把 PDF、文档和幻灯片拆成可检索的段落与表格，让 AI 引用具体页码和位置。
+- **主要目的**　核查长报告里的数字时，可以直接回到对应表格，少翻几十页。
+- **适合谁使用**　适合做文档问答、能给 AI 助手连接本地检索服务的人。
+- **今日关注理由**　选一张没有边框的表格，核对返回数字、行名和页码是否都对得上。
 
-创建约 3 天，累计 638 星，按创建以来的平均速度估算
+创建约 20 天，累计 673 星，按两次采集间的涨星速度计算
 
-语言 Python · Fork 74 · 许可证 MIT · 标签 antigravity、cli、gemini、mcp-server、subagents
+语言 Python · Fork 6 · 许可证 MIT · 标签 agents、ai-agents、claude、document-retrieval、fastapi
 
 [返回潜力新星榜](#潜力新星榜)
 
@@ -393,186 +393,186 @@
 
 | 排名 | 项目 | 能做什么 | 总 Star | 较上次 | 近 3 天 | 近 7 天 |
 | ---: | --- | --- | ---: | ---: | ---: | ---: |
-| 1 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 把全球新闻、冲突、航运和其他动态放进同一张地图与仪表盘。 | 94,970 | +278 | +1,422 | +3,275 |
-| 2 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 在一个看板中给多个 AI 助手分任务、设目标并查看成本和权限。 | 122,154 | +319 | +813 | +1,645 |
-| 3 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 在桌面界面切换编程助手的模型提供商，并统一管理工具和技能配置。 | 161,540 | +336 | +790 | +1,590 |
-| 4 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 把多个模型提供商接到同一个接口，并按限额和可用性切换请求路线。 | 94,273 | +239 | +545 | +1,248 |
-| 5 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 在 Claude Code、Codex 等编码助手之上组织多个助手、记忆和工作流程。 | 84,414 | +108 | +228 | +987 |
-| 6 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 用 Python 从网页提取内容，并组织从单次请求到批量抓取的流程。 | 109,524 | +115 | +341 | +963 |
-| 7 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 给 AI 助手增加多个网站的搜索、阅读、视频字幕和结构化信息接入。 | 120,615 | +353 | +733 | +1,840 |
-| 8 | [usestrix/strix](https://github.com/usestrix/strix) | 让 AI 助手测试应用漏洞，并整理验证、修复建议和报告。 | 80,588 | +180 | +411 | +930 |
-| 9 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 把 AI 工程课程、代码实验和项目挑战排成可逐步学习的路线。 | 83,311 | +78 | +205 | +892 |
-| 10 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | 尝试把 WiFi 信号变化变成人员存在、运动和生命体征等感知信息。 | 107,460 | +76 | +287 | +891 |
-| 11 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 汇集可学习和改编的 AI 助手、技能与资料问答应用示例。 | 148,176 | +102 | +345 | +882 |
-| 12 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 根据主题或关键词串起脚本、素材、字幕、音乐和短视频合成。 | 149,286 | +125 | +330 | +866 |
-| 13 | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 压缩测试、差异和日志等命令输出，再把结果交给 AI 编程助手。 | 89,990 | +138 | +283 | +783 |
-| 14 | [Infisical/infisical](https://github.com/Infisical/infisical) | 集中管理应用密钥、证书以及人员和 AI 助手的访问权限。 | 34,157 | +74 | +263 | +768 |
-| 15 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 记录编码助手会话中的活动，压缩后在后续任务中找回相关背景。 | 123,015 | +126 | +297 | +746 |
+| 1 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 给 AI 助手接上长期记忆，让它从过去的对话中整理经验，供后续任务参考。 | 74,050 | +391 | +1,466 | +5,653 |
+| 2 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 把想法、计划或代码结构变成能点开探索的网页图解。 | 111,492 | +631 | +1,799 | +4,568 |
+| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 它会从做过的任务中整理可复用的技能，还能查找以前的对话。 | 273,561 | +638 | +1,874 | +3,863 |
+| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 为 Codex 等编程助手提供任务规则、记忆和安全相关配置，强调动手前先做调研。 | 323,964 | +578 | +1,498 | +3,683 |
+| 5 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 把新闻、航运、航空和气候等信息放到一张可切换图层的地图上。 | 95,230 | +260 | +1,021 | +3,370 |
+| 6 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 把代码、配置、数据库表和文档连成一张能查询的关系图。 | 161,794 | +460 | +1,170 | +2,664 |
+| 7 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 在本机设置统一的模型入口，供 DeepSeek Harness 等工具连接不同服务。 | 99,045 | +357 | +1,049 | +2,571 |
+| 8 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 让 AI 搜索和读取网页，把页面整理成易读文本，也能连接论文等资料源。 | 221,116 | +412 | +1,031 | +2,410 |
+| 9 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 围绕一个问题跨论坛、社交平台和视频网站查找近期讨论。 | 85,095 | +356 | +952 | +2,248 |
+| 10 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 用一个看板给多个 AI 助手分配目标，跟踪工作、权限和成本。 | 122,446 | +292 | +833 | +1,701 |
+| 11 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 用桌面界面集中切换模型服务商，管理编程助手的工具连接、技能和提示词。 | 161,859 | +319 | +898 | +1,673 |
+| 12 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 让多个模型服务共用一个接口，并按剩余额度选择可用服务。 | 94,512 | +239 | +581 | +1,267 |
+| 13 | [usestrix/strix](https://github.com/usestrix/strix) | 把应用安全检查接入代码评审流程，给开发人员提供问题和修复线索。 | 80,755 | +167 | +441 | +970 |
+| 14 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 用 Python 从网页中选取需要的内容，也能把单页提取扩展为多页采集。 | 109,672 | +148 | +352 | +939 |
+| 15 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | 研究如何根据 Wi-Fi 信号变化判断房间里是否有人活动，并连接智能家居系统。 | 107,579 | +119 | +264 | +909 |
 
-### 1. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
+### 1. [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
 
-- **项目是什么**　把全球新闻、冲突、航运和其他动态放进同一张地图与仪表盘。
-- **主要目的**　跟踪同一事件的多个来源时，减少在新闻、地图和基础设施信息间来回切换。
-- **适合谁使用**　适合研究全球动态的信息分析人员；公开页面可浏览，自托管需要技术配置。
-- **今日关注理由**　近 7 天都有上涨记录；可抽查一个地图事件的来源和时间，免费页面与 Pro 功能需区分。
+- **项目是什么**　给 AI 助手接上长期记忆，让它从过去的对话中整理经验，供后续任务参考。
+- **主要目的**　让助手在新会话中也能参考用户先前的纠正，减少重复解释。
+- **适合谁使用**　适合在做长期陪伴或持续协作应用、能接入记忆服务的开发者。
+- **今日关注理由**　先给出旧偏好再更新它，隔几轮询问，看助手能否准确采用新要求。
 
-7 天净增 3275 星，其中 7 天上涨
+7 天净增 5653 星，其中 7 天上涨
 
-语言 TypeScript · Fork 14,772 · 许可证 AGPL-3.0 · 标签 agent、ai、dashboard、gemini-cli-extension、geopolitics
+语言 Python · Fork 9,164 · 许可证 MIT · 标签 agentic-ai、agents、ai-memory、memory
 
-### 2. [paperclipai/paperclip](https://github.com/paperclipai/paperclip)
+### 2. [tt-a1i/archify](https://github.com/tt-a1i/archify)
 
-- **项目是什么**　在一个看板中给多个 AI 助手分任务、设目标并查看成本和权限。
-- **主要目的**　同时运行多个助手时，避免不知道谁在做什么、花了多少以及任务是否衔接。
-- **适合谁使用**　适合组织持续自动化任务的开发者和团队；需要搭建服务并接入自己的助手。
-- **今日关注理由**　近 7 天都有上涨记录，值得看任务、预算和审批是否形成可追踪的闭环。
+- **项目是什么**　把想法、计划或代码结构变成能点开探索的网页图解。
+- **主要目的**　解释复杂流程时，读者可以顺着图逐步查看各部分的关系。
+- **适合谁使用**　适合用编程助手整理学习路线、讲解方案或评审代码的人。
+- **今日关注理由**　把同一计划分别做成流程图和单页说明，比较哪一种更容易看出遗漏步骤。
 
-7 天净增 1645 星，其中 7 天上涨
+7 天净增 4568 星，其中 7 天上涨
 
-语言 TypeScript · Fork 20,416 · 许可证 MIT · 标签 acpx、agent-orchestration、agent-skills、agentic-ai、ai-agents
+语言 JavaScript · Fork 7,624 · 许可证 Apache-2.0 · 标签 agent-skills、ai-agents、architecture-diagram、claude-code、claude-skills
 
-### 3. [farion1231/cc-switch](https://github.com/farion1231/cc-switch)
+### 3. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
-- **项目是什么**　在桌面界面切换编程助手的模型提供商，并统一管理工具和技能配置。
-- **主要目的**　经常换模型或维护多个助手时，减少手工编辑多个配置文件。
-- **适合谁使用**　适合已使用 Claude Code、Codex 等工具的人；仍需准备合适的账号或接口密钥。
-- **今日关注理由**　近 7 天持续上涨，可观察切换配置前后的差异与恢复方式；赞助商模型介绍不是工具实测。
+- **项目是什么**　它会从做过的任务中整理可复用的技能，还能查找以前的对话。
+- **主要目的**　重复处理同类工作时，可以沿用上次的步骤，再根据反馈修改。
+- **适合谁使用**　适合有固定工作流程、愿意连接模型或部署助手的用户。
+- **今日关注理由**　观察它第二次做同类任务时，能否只沿用通用做法，避免把上次的特殊要求也带进来。
 
-7 天净增 1590 星，其中 7 天上涨
+7 天净增 3863 星，其中 7 天上涨
 
-语言 Rust · Fork 10,501 · 许可证 MIT · 标签 ai-tools、claude-code、codex、deepseek-harness、desktop-app
+语言 Python · Fork 62,434 · 许可证 NOASSERTION · 标签 ai、ai-agent、ai-agents、anthropic、chatgpt
 
-### 4. [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+### 4. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
-- **项目是什么**　把多个模型提供商接到同一个接口，并按限额和可用性切换请求路线。
-- **主要目的**　单个接口用完额度或暂时不可用时，减少应用端反复改配置的工作。
-- **适合谁使用**　适合管理多个模型接口的开发者；需要理解密钥、路由与第三方免费额度。
-- **今日关注理由**　近 7 天都有上涨记录。作者汇总的免费额度不是每位用户必然获得的额度，应逐渠道核实。
+- **项目是什么**　为 Codex 等编程助手提供任务规则、记忆和安全相关配置，强调动手前先做调研。
+- **主要目的**　助手一接到需求就写代码时，容易忽略项目已有的做法。
+- **适合谁使用**　适合熟悉代码库、想统一团队开发习惯的工程师。
+- **今日关注理由**　先对照一项小需求，看规则能否让助手先说明查过哪些资料、还缺哪些信息。
 
-7 天净增 1248 星，其中 7 天上涨
+7 天净增 3683 星，其中 7 天上涨
 
-语言 TypeScript · Fork 14,969 · 许可证 MIT · 标签 a2a、ai-agents、ai-gateway、anthropic、claude
+语言 JavaScript · Fork 47,384 · 许可证 MIT · 标签 ai-agents、anthropic、claude、claude-code、developer-tools
 
-### 5. [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
+### 5. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
 
-- **项目是什么**　在 Claude Code、Codex 等编码助手之上组织多个助手、记忆和工作流程。
-- **主要目的**　复杂任务需要分工和保留背景时，用一个编排层管理多个执行环节。
-- **适合谁使用**　适合探索多助手协作的开发者；需要理解工具配置并检查任务之间的衔接。
-- **今日关注理由**　近 7 天都有上涨记录，但当前摘录较短；可先核对一条任务如何分配、返回和验收。
+- **项目是什么**　把新闻、航运、航空和气候等信息放到一张可切换图层的地图上。
+- **主要目的**　追踪同一地区的变化时，能在地图上对照多个来源和时间点。
+- **适合谁使用**　适合做地区动态研究的人，可先浏览在线面板，自行部署则需要技术基础。
+- **今日关注理由**　选同一区域切换两个图层，核对原始出处和更新时间，再判断它们有无关联。
 
-7 天净增 987 星，其中 7 天上涨
+7 天净增 3370 星，其中 7 天上涨
 
-语言 TypeScript · Fork 9,937 · 许可证 MIT · 标签 agent-memory、agent-orchestration、agentic-ai、agentic-workflow、ai-agents
+语言 TypeScript · Fork 14,599 · 许可证 AGPL-3.0 · 标签 agent、ai、dashboard、gemini-cli-extension、geopolitics
 
-### 6. [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)
+### 6. [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
 
-- **项目是什么**　用 Python 从网页提取内容，并组织从单次请求到批量抓取的流程。
-- **主要目的**　网页内容结构复杂或需要批量整理时，减少手写每个页面处理步骤。
-- **适合谁使用**　适合会 Python、需要采集网页数据的开发者；还需处理网站规则与访问限制。
-- **今日关注理由**　近 7 天都有上涨记录；README 留存摘录主要是页首，具体适配和稳定性需要再核对。
+- **项目是什么**　把代码、配置、数据库表和文档连成一张能查询的关系图。
+- **主要目的**　接手陌生项目时，可以顺着关系线找某项功能牵涉哪些文件。
+- **适合谁使用**　适合会读代码、希望用编程助手梳理项目的维护者。
+- **今日关注理由**　沿一条关系线返回源码，检查工具给出的连接理由是否成立。
 
-7 天净增 963 星，其中 7 天上涨
+7 天净增 2664 星，其中 7 天上涨
 
-语言 Python · Fork 11,550 · 许可证 BSD-3-Clause · 标签 ai、ai-scraping、automation、crawler、crawling
+语言 Python · Fork 15,626 · 许可证 Apache-2.0 · 标签 ai-agents、antigravity、ast、claude-code、code-analysis
 
-### 7. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+### 7. [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
 
-- **项目是什么**　给 AI 助手增加多个网站的搜索、阅读、视频字幕和结构化信息接入。
-- **主要目的**　通用搜索找不到登录后内容或中文平台材料时，提供按平台使用的入口。
-- **适合谁使用**　适合跨平台整理资料的技术用户；部分渠道仍有登录、网络和工具配置门槛。
-- **今日关注理由**　7 天净增与上涨天数要一起看，本次只有 5 天上涨；可抽查一个渠道返回的原文与日期。
+- **项目是什么**　在本机设置统一的模型入口，供 DeepSeek Harness 等工具连接不同服务。
+- **主要目的**　切换模型时，可以集中管理服务地址和自有账号。
+- **适合谁使用**　适合会配置模型服务的用户，可选桌面版、插件或独立服务。
+- **今日关注理由**　本机运行的是连接工具，仍需核对请求发往哪里，免费额度以实际服务条件为准。
 
-7 天净增 1840 星，其中 5 天上涨
+7 天净增 2571 星，其中 7 天上涨
 
-语言 Python · Fork 10,946 · 许可证 MIT · 标签 agent-infrastructure、ai-agent、ai-search、automation、bilibili
+语言 JavaScript · Fork 2,867 · 许可证 NOASSERTION · 标签 ai-agents、deepseek、deepseek-harness、developer-tools、dsh
 
-### 8. [usestrix/strix](https://github.com/usestrix/strix)
+### 8. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
-- **项目是什么**　让 AI 助手测试应用漏洞，并整理验证、修复建议和报告。
-- **主要目的**　应用开发中发现安全问题后，需要把问题证据和修复行动接到一起。
-- **适合谁使用**　适合在自有或明确授权范围内工作的开发者和安全团队；需要测试环境与专业复核。
-- **今日关注理由**　近 7 天都有上涨记录。可观察如何验证发现和审阅补丁，作者的速度与准确性描述未在此复测。
+- **项目是什么**　让 AI 搜索和读取网页，把页面整理成易读文本，也能连接论文等资料源。
+- **主要目的**　网页导航和广告夹在正文里时，便于先提取内容再交给助手整理。
+- **适合谁使用**　适合做资料检索或知识库的开发者，需按需求选择本地工具、自行部署或托管服务。
+- **今日关注理由**　对照一页带表格的网页，检查提取后的栏目名称和数字是否还一一对应。
 
-7 天净增 930 星，其中 7 天上涨
+7 天净增 2410 星，其中 7 天上涨
 
-语言 Python · Fork 9,408 · 许可证 Apache-2.0 · 标签 agents、ai-hacking、ai-penetration-testing、ai-pentesting、ai-security
+语言 TypeScript · Fork 11,634 · 许可证 AGPL-3.0 · 标签 ai、ai-agents、ai-crawler、ai-scraping、ai-search
 
-### 9. [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
+### 9. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-- **项目是什么**　把 AI 工程课程、代码实验和项目挑战排成可逐步学习的路线。
-- **主要目的**　只会调用模型却不理解内部机制时，可以结合实现、测试和失败分析补基础。
-- **适合谁使用**　适合有编程基础、想系统练模型、资料检索和助手开发的学习者。
-- **今日关注理由**　近 7 天都有上涨记录；先挑一个实验保留输入、代码与评估结果，比只刷课程目录更便于检验理解。
+- **项目是什么**　围绕一个问题跨论坛、社交平台和视频网站查找近期讨论。
+- **主要目的**　想了解用户对某次更新的反馈时，减少逐个平台反复搜索的工作。
+- **适合谁使用**　适合会给 AI 助手配置技能、需要查用户反馈的产品和研究人员。
+- **今日关注理由**　排序会参考点赞和浏览等信号，可把高互动帖子与具体使用记录分开核对。
 
-7 天净增 892 星，其中 7 天上涨
+7 天净增 2248 星，其中 7 天上涨
 
-语言 Python · Fork 15,022 · 许可证 MIT · 标签 agents、ai、ai-agents、ai-engineering、computer-vision
+语言 Python · Fork 7,698 · 许可证 MIT · 标签 agent-skills、artificial-intelligence、automation、bot、codex
 
-### 10. [ruvnet/RuView](https://github.com/ruvnet/RuView)
+### 10. [paperclipai/paperclip](https://github.com/paperclipai/paperclip)
 
-- **项目是什么**　尝试把 WiFi 信号变化变成人员存在、运动和生命体征等感知信息。
-- **主要目的**　希望研究不依靠摄像头的室内感知时，提供硬件、模型和智能家居集成线索。
-- **适合谁使用**　适合有无线信号、硬件和部署基础的研究者；不能把效果理解为任意路由器开箱即用。
-- **今日关注理由**　近 7 天都有上涨记录。可先核对所需硬件和测试环境，呼吸心率等能力不能直接当成医疗测量。
+- **项目是什么**　用一个看板给多个 AI 助手分配目标，跟踪工作、权限和成本。
+- **主要目的**　同时推进多项任务时，方便查清谁在负责、做到了哪里、花了多少。
+- **适合谁使用**　适合管理多个助手的团队，自行搭建需要运行 Node.js 服务。
+- **今日关注理由**　挑一项多人协作任务，检查能否把它的负责人、预算和执行记录对应起来。
 
-7 天净增 891 星，其中 7 天上涨
+7 天净增 1701 星，其中 7 天上涨
 
-语言 Rust · Fork 13,991 · 许可证 MIT · 标签 claude、claude-code、esp32、firmware、home-assistant
+语言 TypeScript · Fork 20,461 · 许可证 MIT · 标签 acpx、agent-orchestration、agent-skills、agentic-ai、ai-agents
 
-### 11. [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
+### 11. [farion1231/cc-switch](https://github.com/farion1231/cc-switch)
 
-- **项目是什么**　汇集可学习和改编的 AI 助手、技能与资料问答应用示例。
-- **主要目的**　想动手做应用却不知道从哪里起步时，可以先拆解一个已有案例。
-- **适合谁使用**　适合具备 Python 或应用开发基础的学习者；模型和第三方服务可能需要额外配置。
-- **今日关注理由**　近 7 天都有上涨记录；选一个小示例先画清输入、调用和输出，再用异常输入检查边界。
+- **项目是什么**　用桌面界面集中切换模型服务商，管理编程助手的工具连接、技能和提示词。
+- **主要目的**　多个助手的配置文件格式不同，逐个手改容易写错。
+- **适合谁使用**　适合在 Claude Code、Codex 等工具之间切换、已有模型服务配置的人。
+- **今日关注理由**　重点核对不同助手各自使用的配置，尤其是切换一个工具后其他工具是否受影响。
 
-7 天净增 882 星，其中 7 天上涨
+7 天净增 1673 星，其中 7 天上涨
 
-语言 Python · Fork 21,889 · 许可证 Apache-2.0 · 标签 agents、llms、python、rag
+语言 Rust · Fork 10,516 · 许可证 MIT · 标签 ai-tools、claude-code、codex、deepseek-harness、desktop-app
 
-### 12. [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)
+### 12. [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
 
-- **项目是什么**　根据主题或关键词串起脚本、素材、字幕、音乐和短视频合成。
-- **主要目的**　制作简单视频时，把原本分散的文案、素材匹配和合成环节接成流程。
-- **适合谁使用**　适合愿意配置模型与素材服务的视频制作人员；自动结果仍需检查内容与素材使用条件。
-- **今日关注理由**　近 7 天都有上涨记录；可检查脚本与画面是否一致、字幕是否正确，不应把工具名理解成收入承诺。
+- **项目是什么**　让多个模型服务共用一个接口，并按剩余额度选择可用服务。
+- **主要目的**　某个服务达到限额时，应用可以转向已配置的备用服务。
+- **适合谁使用**　适合维护多模型应用、能管理服务密钥和数据去向的开发者。
+- **今日关注理由**　看清每条请求最终由谁处理，项目列出的总额度不能直接当作个人可用额度。
 
-7 天净增 866 星，其中 7 天上涨
+7 天净增 1267 星，其中 7 天上涨
 
-语言 Python · Fork 24,103 · 许可证 MIT · 标签 ai-video-generator、content-creation、ffmpeg、instagram-reels、llm
+语言 TypeScript · Fork 15,026 · 许可证 MIT · 标签 a2a、ai-agents、ai-gateway、anthropic、claude
 
-### 13. [rtk-ai/rtk](https://github.com/rtk-ai/rtk)
+### 13. [usestrix/strix](https://github.com/usestrix/strix)
 
-- **项目是什么**　压缩测试、差异和日志等命令输出，再把结果交给 AI 编程助手。
-- **主要目的**　长终端输出里有很多重复内容时，让助手先看到更紧凑的信息。
-- **适合谁使用**　适合经常让 AI 运行开发命令的人；需要接入命令代理并理解保留了哪些内容。
-- **今日关注理由**　近 7 天都有上涨记录。可同时检查压缩后的错误信息与原始日志，节省比例依命令而变。
+- **项目是什么**　把应用安全检查接入代码评审流程，给开发人员提供问题和修复线索。
+- **主要目的**　让团队在合并代码前就有机会复核风险，减少上线后返工。
+- **适合谁使用**　适合在授权测试环境中维护自有应用的开发和安全团队。
+- **今日关注理由**　评估时看报告能否让维护者判断影响范围、记录误报并复查修复结果。
 
-7 天净增 783 星，其中 7 天上涨
+7 天净增 970 星，其中 7 天上涨
 
-语言 Rust · Fork 5,836 · 许可证 Apache-2.0 · 标签 agentic-coding、ai-coding、anthropic、claude-code、cli
+语言 Python · Fork 9,443 · 许可证 Apache-2.0 · 标签 agents、ai-hacking、ai-penetration-testing、ai-pentesting、ai-security
 
-### 14. [Infisical/infisical](https://github.com/Infisical/infisical)
+### 14. [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)
 
-- **项目是什么**　集中管理应用密钥、证书以及人员和 AI 助手的访问权限。
-- **主要目的**　多个环境到处复制密钥时，帮助统一保存、同步、轮换和追踪配置。
-- **适合谁使用**　适合负责应用部署和权限管理的工程团队；需要按项目设置权限和服务接入。
-- **今日关注理由**　近 7 天都有上涨记录，可观察临时密钥和版本恢复怎样减少长期散落的凭据。
+- **项目是什么**　用 Python 从网页中选取需要的内容，也能把单页提取扩展为多页采集。
+- **主要目的**　整理一批格式相近的网页时，可以复用同一套字段提取规则。
+- **适合谁使用**　适合了解网页结构、会写 Python 且获准采集相应内容的人。
+- **今日关注理由**　用两张布局略有差异的自有页面测试，看看缺少字段时会不会把相邻内容填错。
 
-7 天净增 768 星，其中 7 天上涨
+7 天净增 939 星，其中 7 天上涨
 
-语言 TypeScript · Fork 2,804 · 许可证 NOASSERTION · 标签 acme、agents、ai-agents、certificate-management、devsecops
+语言 Python · Fork 11,562 · 许可证 BSD-3-Clause · 标签 ai、ai-scraping、automation、crawler、crawling
 
-### 15. [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
+### 15. [ruvnet/RuView](https://github.com/ruvnet/RuView)
 
-- **项目是什么**　记录编码助手会话中的活动，压缩后在后续任务中找回相关背景。
-- **主要目的**　换一次会话就要重新说明项目时，帮助保存可复用的工作信息。
-- **适合谁使用**　适合用编码助手做长期项目的用户；需要安装并检查记录和召回的内容。
-- **今日关注理由**　近 7 天都有上涨记录。可测试旧决定能否准确找回，描述中的全面捕获不应视为记忆永远正确。
+- **项目是什么**　研究如何根据 Wi-Fi 信号变化判断房间里是否有人活动，并连接智能家居系统。
+- **主要目的**　希望实现有人时触发家居设备的场景，可以探索不采集画面的感知方式。
+- **适合谁使用**　适合有硬件调试经验的智能家居爱好者，需确认设备兼容性及在场者同意。
+- **今日关注理由**　先比较空房和有人走动时的误报情况，存在检测和精确动作识别要分开评估。
 
-7 天净增 746 星，其中 7 天上涨
+7 天净增 909 星，其中 7 天上涨
 
-语言 TypeScript · Fork 10,779 · 许可证 Apache-2.0 · 标签 ai、ai-agents、ai-memory、anthropic、artificial-intelligence
+语言 Rust · Fork 14,011 · 许可证 MIT · 标签 claude、claude-code、esp32、firmware、home-assistant
 
 [返回持续增长榜](#持续增长榜)
 
@@ -582,185 +582,185 @@
 
 | 排名 | 项目 | 能做什么 | 总 Star | 较上次 | 近 3 天 | 近 7 天 |
 | ---: | --- | --- | ---: | ---: | ---: | ---: |
-| 1 | [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 通过教程和代码练习，从调用大模型走到自己构建能使用工具的 AI 助手。 | 89,999 | +139 | +186 | +565 |
-| 2 | [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | 按主题整理 Java 后端基础、系统设计和 AI 应用开发的面试学习材料。 | 159,889 | +9 | +23 | +56 |
-| 3 | [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book) | 介绍机器学习系统如何搭建以及为什么这样设计的开放教材系列。 | 30,488 | +13 | +30 | +63 |
-| 4 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 把本地视频、链接或直播回放切成短片，并生成字幕、封面和标题。 | 24,250 | — | — | — |
-| 5 | [adongwanai/AgentGuide](https://github.com/adongwanai/AgentGuide) | 为 AI 助手开发、算法与求职准备整理学习路径、技术资料和实践项目。 | 12,805 | — | — | — |
-| 6 | [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) | 提供从认识 AI 助手到使用或开发助手的三语学习地图和练习。 | 9,269 | — | — | — |
-| 7 | [WangRongsheng/awesome-LLM-resources](https://github.com/WangRongsheng/awesome-LLM-resources) | 按数据、训练、推理、资料问答和助手等主题整理大模型资源。 | 9,206 | — | — | — |
-| 8 | [ashishps1/learn-ai-engineering](https://github.com/ashishps1/learn-ai-engineering) | 把数学、Python、机器学习、大模型和助手工程的免费学习资源分门别类。 | 6,287 | — | — | — |
-| 9 | [TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) | 用可运行的笔记本和自动检查练习，学习 AI 系统与工程任务。 | 4,039 | — | — | — |
-| 10 | [amitshekhariitbhu/ai-engineering-interview-questions](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) | 按模型基础、资料问答、助手、系统设计和评估等主题整理 AI 工程面试问答。 | 3,932 | — | — | — |
-| 11 | [Snailclimb/interview-guide](https://github.com/Snailclimb/interview-guide) | 上传简历并进行文字或语音模拟面试，也能管理面试日程和资料知识库。 | 3,607 | — | — | — |
-| 12 | [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) | 让编码助手匹配应用现有图标、修正图标细节或绘制新的 SVG 图标。 | 871 | — | — | — |
-| 13 | [assafkip/claudemy](https://github.com/assafkip/claudemy) | 给出一个主题后，搜集网页资料并生成带来源卡片的短音频课程。 | 741 | — | — | — |
-| 14 | [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) | 让编码助手把参考图片变成可在浏览器实时观看的 Three.js 三维场景。 | 301 | — | — | — |
-| 15 | [banbanzhige/zeqi](https://github.com/banbanzhige/zeqi) | 在本地整理多个招聘平台的岗位，并辅助筛选、简历修改和面试准备。 | 265 | — | — | — |
+| 1 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 这套实操课程带你写出模型组件、资料检索流程和能执行任务的 AI 助手。 | 83,411 | +100 | +225 | +579 |
+| 2 | [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 这本中文教程从智能体如何决定下一步讲起，逐步带你搭建多个助手协作的应用。 | 90,071 | +72 | +211 | +507 |
+| 3 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 把访谈、课程或直播回放切成短片，还能跟随说话人调整画面并生成字幕。 | 24,367 | +117 | — | — |
+| 4 | [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | 按主题整理 Java 后端面试知识，涵盖数据库、并发、系统设计和 AI 应用开发。 | 159,898 | +9 | +24 | +59 |
+| 5 | [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book) | 这套开放教材从基础到大规模部署，讲机器学习系统如何搭建和测量。 | 30,502 | +14 | +36 | +71 |
+| 6 | [adongwanai/AgentGuide](https://github.com/adongwanai/AgentGuide) | 把智能体教程、研究资料和面试练习分成开发、算法和科研几条路线。 | 12,828 | +23 | — | — |
+| 7 | [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) | 这份中英学习地图把使用现成助手和自己开发助手分成两条路线。 | 9,289 | +20 | — | — |
+| 8 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 把简历与岗位要求逐条比较，辅助修改求职材料、准备面试并跟踪申请。 | 89,007 | — | — | — |
+| 9 | [amitshekhariitbhu/ai-engineering-interview-questions](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) | 按主题整理 AI 工程面试问答，覆盖模型基础、检索、智能体和上线评测。 | 3,938 | +6 | — | — |
+| 10 | [WangRongsheng/awesome-LLM-resources](https://github.com/WangRongsheng/awesome-LLM-resources) | 按数据、训练、推理、评估和应用等主题整理大模型课程、论文与工具。 | 9,207 | +1 | — | — |
+| 11 | [Snailclimb/interview-guide](https://github.com/Snailclimb/interview-guide) | 把简历分析、文字和语音模拟面试、知识库问答放进同一套应用。 | 3,610 | +3 | — | — |
+| 12 | [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) | 让编程助手参照一张图片，用 Three.js 搭出浏览器里实时显示的三维场景。 | 341 | +40 | — | — |
+| 13 | [ashishps1/learn-ai-engineering](https://github.com/ashishps1/learn-ai-engineering) | 把数学、Python、机器学习、大模型和智能体资料按学习主题整理成路线图。 | 6,287 | +0 | — | — |
+| 14 | [ombharatiya/ai-system-design-guide](https://github.com/ombharatiya/ai-system-design-guide) | 结合案例和面试题，讲解如何为 AI 应用选择模型、组织资料检索并评估效果。 | 5,024 | — | — | — |
+| 15 | [assafkip/claudemy](https://github.com/assafkip/claudemy) | 给 Claude 一个主题，它会查找网页，整理成带出处的系列音频短课，每节约两分钟。 | 744 | +3 | — | — |
 
-### 1. [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)
+### 1. [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
 
-- **项目是什么**　通过教程和代码练习，从调用大模型走到自己构建能使用工具的 AI 助手。
-- **主要目的**　把模型基础、工具调用、记忆、资料检索和评估串起来，避免只会照抄单个例子。
-- **适合谁使用**　适合想做第一个助手项目的学习者；代码部分需要 Python 和模型接口基础。
-- **今日关注理由**　可先实现一个会调用工具的小助手，再记录失败案例；求职时能说明设计选择和验证方法。
+- **项目是什么**　这套实操课程带你写出模型组件、资料检索流程和能执行任务的 AI 助手。
+- **主要目的**　看过原理却不知道程序为什么答错时，可以通过实验和评测定位问题。
+- **适合谁使用**　适合有一点编程基础、想做出可演示作品的学习者，有中文入口。
+- **今日关注理由**　做一组资料检索实验，保留代码、失败问题和改进前后的结果，面试时用它们解释取舍。
 
-较上次 +139 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
+较上次 +100 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
 
-语言 Python · Fork 11,241 · 许可证 NOASSERTION · 标签 agent、llm、rag、tutorial
+语言 Python · Fork 15,040 · 许可证 MIT · 标签 agents、ai、ai-agents、ai-engineering、computer-vision
 
-### 2. [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide)
+### 2. [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)
 
-- **项目是什么**　按主题整理 Java 后端基础、系统设计和 AI 应用开发的面试学习材料。
-- **主要目的**　准备面试时知识点零散，可以按路线检查数据库、并发和项目经验中的薄弱环节。
-- **适合谁使用**　适合有 Java 基础的后端求职者；部分补充材料和项目教程需单独了解获取条件。
-- **今日关注理由**　选一道系统设计题先独立作答，再对照资料补缺口；AI 应用章节可联系自己的真实项目。
+- **项目是什么**　这本中文教程从智能体如何决定下一步讲起，逐步带你搭建多个助手协作的应用。
+- **主要目的**　用过现成工具却说不清模型怎样选择动作时，可以从基本原理补起。
+- **适合谁使用**　适合想从使用助手转向自己开发的学习者，实践部分需要写 Python。
+- **今日关注理由**　给同一任务画两张图，一张由人预先定好步骤，另一张标出模型需要自行判断的地方。
+
+较上次 +72 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
+
+语言 Python · Fork 11,254 · 许可证 NOASSERTION · 标签 agent、llm、rag、tutorial
+
+### 3. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
+
+- **项目是什么**　把访谈、课程或直播回放切成短片，还能跟随说话人调整画面并生成字幕。
+- **主要目的**　整理长录像时，可以先看候选片段，再决定哪些值得精剪。
+- **适合谁使用**　适合有权处理原视频、愿意逐段复核内容的剪辑人员，可用桌面工具。
+- **今日关注理由**　选一段有两人交替发言的录像，逐句检查画面是否跟对人、切点是否截掉上下文。
+
+较上次 +117 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
+
+语言 Python · Fork 3,103 · 许可证 MIT · 标签 ai-agent、ai-video-editor、claude-code、content-repurposing、desktop-app
+
+### 4. [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide)
+
+- **项目是什么**　按主题整理 Java 后端面试知识，涵盖数据库、并发、系统设计和 AI 应用开发。
+- **主要目的**　准备带知识库问答的后端项目时，能把传统后端问题和模型调用放在一起复习。
+- **适合谁使用**　适合已有 Java 基础、准备后端或 AI 应用开发面试的人。
+- **今日关注理由**　试着画出一次知识库问答的数据流，讲清数据库查什么、模型又负责什么。
 
 较上次 +9 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
 
-语言 JavaScript · Fork 46,056 · 许可证 Apache-2.0 · 标签 agent、ai、context-engineering、deepseek、interview
+语言 JavaScript · Fork 46,058 · 许可证 Apache-2.0 · 标签 agent、ai、context-engineering、deepseek、interview
 
-### 3. [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book)
+### 5. [harvard-edge/cs249r_book](https://github.com/harvard-edge/cs249r_book)
 
-- **项目是什么**　介绍机器学习系统如何搭建以及为什么这样设计的开放教材系列。
-- **主要目的**　理解模型原理后，还要认识训练、部署、硬件与系统限制之间的关系。
-- **适合谁使用**　适合有机器学习和编程基础、想深入工程系统的学生及开发者。
-- **今日关注理由**　可以围绕一个性能或资源取舍写出自己的解释，面试时说明约束比背术语更有用。
+- **项目是什么**　这套开放教材从基础到大规模部署，讲机器学习系统如何搭建和测量。
+- **主要目的**　一个模型能在电脑上运行，换到小设备上还要重新考虑内存和计算限制。
+- **适合谁使用**　适合想学习系统设计、有编程和机器学习基础的学生，译文可能落后于原版。
+- **今日关注理由**　为同一任务列出手机和云端各自要测的指标，再解释为什么会选择不同方案。
 
-较上次 +13 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
+较上次 +14 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
 
-语言 Python · Fork 3,719 · 许可证 NOASSERTION · 标签 agentic-ai、ai-agents、artificial-intelligence、cloud-ml、computer-systems
+语言 Python · Fork 3,712 · 许可证 NOASSERTION · 标签 agentic-ai、ai-agents、artificial-intelligence、cloud-ml、computer-systems
 
-### 4. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
+### 6. [adongwanai/AgentGuide](https://github.com/adongwanai/AgentGuide)
 
-- **项目是什么**　把本地视频、链接或直播回放切成短片，并生成字幕、封面和标题。
-- **主要目的**　长访谈里找片段、重构画幅和校字幕步骤分散时，用本地工作台集中处理。
-- **适合谁使用**　适合处理长视频的剪辑人员；需要本机算力，并选择模型接口或本地模型。
-- **今日关注理由**　先拿一段有完整上下文的访谈检查切点与字幕，不要只按自动评分决定片段是否成立。
+- **项目是什么**　把智能体教程、研究资料和面试练习分成开发、算法和科研几条路线。
+- **主要目的**　准备转岗时，可以按岗位判断先补哪块知识，减少漫无目的地收集链接。
+- **适合谁使用**　适合已有编程基础、要在工程实现和算法研究之间选择方向的求职者。
+- **今日关注理由**　围绕资料检索分别写一份开发方案和一份对比实验，体会两个岗位会追问什么。
 
-含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
+较上次 +23 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
 
-语言 Python · Fork 3,104 · 许可证 MIT · 标签 ai-agent、ai-video-editor、claude-code、content-repurposing、desktop-app
+语言 MDX · Fork 1,214 · 许可证 CC-BY-4.0 · 标签 agentic-rl、agenticrag、ai-agent、claude-code、crewai
 
-### 5. [adongwanai/AgentGuide](https://github.com/adongwanai/AgentGuide)
+### 7. [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh)
 
-- **项目是什么**　为 AI 助手开发、算法与求职准备整理学习路径、技术资料和实践项目。
-- **主要目的**　想转向 AI 工程但不知道先学什么时，按开发岗或算法岗拆开准备。
-- **适合谁使用**　适合有一定编程基础的转岗学习者；需自行实践并区分免费资料与外链服务。
-- **今日关注理由**　可选一个资料检索问答项目，写清目标、评估样例和失败原因，形成可讲述的项目经历。
+- **项目是什么**　这份中英学习地图把使用现成助手和自己开发助手分成两条路线。
+- **主要目的**　初次接触智能体时，可以按目标选择起点，避免一开始就卡在环境配置上。
+- **适合谁使用**　只想试用的人可从免编程练习开始，自建工具的人可先补 Python 和接口基础。
+- **今日关注理由**　拿一条含时间和地点的消息生成提醒草稿，核对它有没有漏掉条件或擅自补信息。
 
-含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
+较上次 +20 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
 
-语言 MDX · Fork 1,213 · 许可证 CC-BY-4.0 · 标签 agentic-rl、agenticrag、ai-agent、claude-code、crewai
+语言 Python · Fork 1,142 · 许可证 MIT · 标签 agentic-ai、agentic-workflows、ai-agent、ai-agents、awesome-list
 
-### 6. [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh)
+### 8. [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)
 
-- **项目是什么**　提供从认识 AI 助手到使用或开发助手的三语学习地图和练习。
-- **主要目的**　把 Python、Git、模型调用等前置基础放在路线前面，减少跳步骤造成的卡点。
-- **适合谁使用**　适合刚接触 Agent 的人；不熟编程可先走使用路线，开发路线再补基础。
-- **今日关注理由**　先做用 Python 读取公开数据的小练习，保存输入输出与代码，检验自己是否具备后续项目基础。
-
-含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
-
-语言 Python · Fork 1,141 · 许可证 MIT · 标签 agentic-ai、agentic-workflows、ai-agent、ai-agents、awesome-list
-
-### 7. [WangRongsheng/awesome-LLM-resources](https://github.com/WangRongsheng/awesome-LLM-resources)
-
-- **项目是什么**　按数据、训练、推理、资料问答和助手等主题整理大模型资源。
-- **主要目的**　面对大量课程、论文和工具时，提供分类入口，方便围绕一个目标找材料。
-- **适合谁使用**　适合想补某一方向知识的学习者；资源清单不是一套保证难度一致的完整课程。
-- **今日关注理由**　围绕一个真实问题选一份教程和一个项目做对照，赞助服务的宣传不能代替资源质量判断。
+- **项目是什么**　把简历与岗位要求逐条比较，辅助修改求职材料、准备面试并跟踪申请。
+- **主要目的**　投多个岗位时，方便看清哪些经历值得突出、哪些要求还缺证据。
+- **适合谁使用**　适合能用 Codex 等命令行助手的求职者，最终提交由本人完成。
+- **今日关注理由**　用同一份脱敏简历比较两个岗位，逐条核实评分依据，删掉草稿中没有经历支撑的表述。
 
 含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
 
-语言 未标注 · Fork 1,159 · 许可证 Apache-2.0 · 标签 awesome-list、book、course、large-language-models、llama
+语言 JavaScript · Fork 16,152 · 许可证 MIT · 标签 agent-skills、ai-agent、ai-job-search、ats、career-ops
 
-### 8. [ashishps1/learn-ai-engineering](https://github.com/ashishps1/learn-ai-engineering)
+### 9. [amitshekhariitbhu/ai-engineering-interview-questions](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions)
 
-- **项目是什么**　把数学、Python、机器学习、大模型和助手工程的免费学习资源分门别类。
-- **主要目的**　不清楚 AI 工程要补哪些基础时，用主题目录找到缺失知识。
-- **适合谁使用**　适合想建立学习路线的初学者；后续实践仍需要 Python，外链课程条件各异。
-- **今日关注理由**　先按目标岗位选一个短主题，完成练习再回到目录补基础，避免把收藏资源当作掌握。
+- **项目是什么**　按主题整理 AI 工程面试问答，覆盖模型基础、检索、智能体和上线评测。
+- **主要目的**　复习时可以先按题目口述，再查答案定位自己没讲清的地方。
+- **适合谁使用**　适合已有基础概念、正在准备 AI 工程或模型应用岗位面试的人。
+- **今日关注理由**　挑一道检索问答题，先用一分钟解释原理，再举例说明如何判断错误发生在查资料还是写答案。
 
-含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
-
-语言 未标注 · Fork 1,491 · 许可证 GPL-3.0 · 标签 agentic-ai、agents、ai、deep-learning、generative-ai
-
-### 9. [TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials)
-
-- **项目是什么**　用可运行的笔记本和自动检查练习，学习 AI 系统与工程任务。
-- **主要目的**　只看教程不知道自己做对没有时，通过练习检查和资源测量获得反馈。
-- **适合谁使用**　适合会写 Python、读报错并用 NumPy 的学习者；入门练习说明可用普通 8GB 内存电脑。
-- **今日关注理由**　可从测量代码时间和内存的练习开始，保留比较结果，用于解释工程方案为何不同。
-
-含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
-
-语言 Python · Fork 1,616 · 许可证 NOASSERTION · 标签 ai-agents、ai-governance、artificial-intelligence、autograding、deep-learning
-
-### 10. [amitshekhariitbhu/ai-engineering-interview-questions](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions)
-
-- **项目是什么**　按模型基础、资料问答、助手、系统设计和评估等主题整理 AI 工程面试问答。
-- **主要目的**　面试准备中不知道会问什么时，用题目清单发现知识盲区。
-- **适合谁使用**　适合已有 AI 应用基础的求职者；部分答案链接到视频，需要继续学习而非只背摘要。
-- **今日关注理由**　抽一道资料检索或评估题，用自己的项目回答，再检查是否说清了限制和验证方法。
-
-含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
+较上次 +6 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
 
 语言 Markdown · Fork 701 · 许可证 Apache-2.0 · 标签 agents、ai、ai-agents、ai-engineering、fine-tuning
 
+### 10. [WangRongsheng/awesome-LLM-resources](https://github.com/WangRongsheng/awesome-LLM-resources)
+
+- **项目是什么**　按数据、训练、推理、评估和应用等主题整理大模型课程、论文与工具。
+- **主要目的**　想学一个方向时，可以从对应目录找到入门材料和后续实践资源。
+- **适合谁使用**　适合会按目标筛选资料的自学者，动手门槛随具体项目而变。
+- **今日关注理由**　分别从知识库和评估目录选一份资料，列出三道问题来检查自己的问答系统。
+
+较上次 +1 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
+
+语言 未标注 · Fork 1,167 · 许可证 Apache-2.0 · 标签 awesome-list、book、course、large-language-models、llama
+
 ### 11. [Snailclimb/interview-guide](https://github.com/Snailclimb/interview-guide)
 
-- **项目是什么**　上传简历并进行文字或语音模拟面试，也能管理面试日程和资料知识库。
-- **主要目的**　简历分析、练习和面试安排分散时，把反馈和后续准备收进同一平台。
-- **适合谁使用**　适合想练面试的求职者，以及准备学习 Java、React 和数据库工程的开发者；部署有技术门槛。
-- **今日关注理由**　可用脱敏简历比较同一道题的文字与语音反馈；项目开源，配套辅导教程另有付费内容。
+- **项目是什么**　把简历分析、文字和语音模拟面试、知识库问答放进同一套应用。
+- **主要目的**　可以围绕自己的项目反复练习回答，再用资料核对遗漏。
+- **适合谁使用**　适合求职者练习，也适合有 Java 和数据库基础的人研究实现，配套教程另收费。
+- **今日关注理由**　用虚构简历和一页项目说明练习，记录哪些追问来自简历、哪些需要查知识库。
 
-含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
+较上次 +3 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
 
 语言 Java · Fork 824 · 许可证 AGPL-3.0 · 标签 gradle、itext7、mapstruct、pgvector、postgresql
 
-### 12. [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)
+### 12. [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents)
 
-- **项目是什么**　让编码助手匹配应用现有图标、修正图标细节或绘制新的 SVG 图标。
-- **主要目的**　同一产品里图标粗细、对齐和明暗模式不一致时，提供统一检查流程。
-- **适合谁使用**　适合制作界面的设计师和前端开发者；需要能预览并检查矢量图。
-- **今日关注理由**　给一个小工具栏补三枚图标，在真实大小与深浅背景下比较，可作为设计实现练习。
+- **项目是什么**　让编程助手参照一张图片，用 Three.js 搭出浏览器里实时显示的三维场景。
+- **主要目的**　学习镜头效果时，可以把光线、材质和相机运动拆开观察。
+- **适合谁使用**　适合会用编程助手、对网页三维制作感兴趣的人，实时预览受显卡能力影响。
+- **今日关注理由**　用自己的参考图固定机位，只改变光线方向，对比阴影和空间层次发生了什么变化。
 
-含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
+较上次 +40 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
 
-语言 Python · Fork 50 · 许可证 MIT · 标签 agent-skills、claude-code-plugin、codex-plugin、cursor-plugin、design-systems
+语言 JavaScript · Fork 43 · 许可证 MIT · 标签 agent-skills、ai-agents、cinematic、claude、codex
 
-### 13. [assafkip/claudemy](https://github.com/assafkip/claudemy)
+### 13. [ashishps1/learn-ai-engineering](https://github.com/ashishps1/learn-ai-engineering)
 
-- **项目是什么**　给出一个主题后，搜集网页资料并生成带来源卡片的短音频课程。
-- **主要目的**　想快速入门主题却被长课程劝退时，按短课学习并配一项小练习。
-- **适合谁使用**　适合使用 Claude Code 的自主学习者；需要网页检索、Python 和音频工具，部分配音需接口密钥。
-- **今日关注理由**　先审听一节样课并回查引用。可练习判断学习材料是否有证据，而不是把生成课程当作权威。
+- **项目是什么**　把数学、Python、机器学习、大模型和智能体资料按学习主题整理成路线图。
+- **主要目的**　面对分散的公开课程时，可以先定位自己缺的基础再选课。
+- **适合谁使用**　适合刚开始自学 AI 工程、需要补数学或编程的读者。
+- **今日关注理由**　先从 Python 入门材料选一道练习，独立做完，再写下下一门机器学习课需要补的概念。
 
-含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
+较上次 +0 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
 
-语言 Python · Fork 90 · 许可证 MIT · 标签 ai-course-generator、ai-education、anthropic、audio-lessons、claude
+语言 未标注 · Fork 1,492 · 许可证 GPL-3.0 · 标签 agentic-ai、agents、ai、deep-learning、generative-ai
 
-### 14. [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents)
+### 14. [ombharatiya/ai-system-design-guide](https://github.com/ombharatiya/ai-system-design-guide)
 
-- **项目是什么**　让编码助手把参考图片变成可在浏览器实时观看的 Three.js 三维场景。
-- **主要目的**　从概念图走到镜头、光照、材质和声音时，提供技能流程及两套完整示例。
-- **适合谁使用**　适合有网页三维与编程基础的创作者；高质量预览和渲染需要合适显卡与工具环境。
-- **今日关注理由**　先改一个示例的镜头或光照并解释变化，可练视觉工程；不必把示例效果当成一键必达。
-
-含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
-
-语言 JavaScript · Fork 39 · 许可证 MIT · 标签 agent-skills、ai-agents、cinematic、claude、codex
-
-### 15. [banbanzhige/zeqi](https://github.com/banbanzhige/zeqi)
-
-- **项目是什么**　在本地整理多个招聘平台的岗位，并辅助筛选、简历修改和面试准备。
-- **主要目的**　跨平台刷岗位难比较时，用共同字段和个人条件汇总候选机会。
-- **适合谁使用**　适合想系统整理求职过程的人；需核对平台接入、账号条件及向模型发送的数据。
-- **今日关注理由**　先拿少量岗位手工核对薪资、技能与硬门槛，再检查推荐是否符合自己；不承诺录用结果。
+- **项目是什么**　结合案例和面试题，讲解如何为 AI 应用选择模型、组织资料检索并评估效果。
+- **主要目的**　把问答原型做成可上线服务时，需要说明设计依据和故障时的处理方式。
+- **适合谁使用**　适合做过小型 AI 应用、准备系统设计面试的工程师。
+- **今日关注理由**　以内部文档问答为例画出查询路径，再说明查不到资料时怎样回答、如何评测。
 
 含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
 
-语言 Java · Fork 47 · 许可证 NOASSERTION · 标签 51job、ai、boss-zhipin、career、desktop-app
+语言 未标注 · Fork 1,002 · 许可证 MIT · 标签 agentic-ai、agentic-workflow、ai、ai-jobs、artificial-intelligence
+
+### 15. [assafkip/claudemy](https://github.com/assafkip/claudemy)
+
+- **项目是什么**　给 Claude 一个主题，它会查找网页，整理成带出处的系列音频短课，每节约两分钟。
+- **主要目的**　没有整段时间听长课时，可以先听一个概念，再回到原始资料核实。
+- **适合谁使用**　适合喜欢听课的自学者，网站可试听，自建课程需要使用 Claude Code 技能。
+- **今日关注理由**　试听谈判示例，核对一条结论有哪些来源赞同、哪些有分歧，再试做课后小练习。
+
+较上次 +3 星　·　含教程、示例或练习线索　·　涉及可动手实践的应用场景　·　近一周有更新
+
+语言 Python · Fork 91 · 许可证 MIT · 标签 ai-course-generator、ai-education、anthropic、audio-lessons、claude
 
 [返回AI 精选榜](#AI 精选榜)
